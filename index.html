@@ -1,0 +1,1943 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Colombia Republic Custom Print | Apparel, Heritage Decor, Cakes & B2B Merch</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              alabaster: '#FAFAFA',
+              ink: '#111827',
+              gold: '#D97706',
+              goldLight: '#FEF3C7',
+              emerald: '#059669',
+              cobalt: '#1D4ED8',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Custom scrollbar polish & subtle animations */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    @keyframes slideInRight {
+      from { transform: translateX(100%); }
+      to { transform: translateX(0); }
+    }
+    @keyframes fadeInScale {
+      from { opacity: 0; transform: scale(0.96); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    .animate-slide-in {
+      animation: slideInRight 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .animate-modal {
+      animation: fadeInScale 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+  </style>
+</head>
+<body class="bg-[#FAFAFA] text-[#111827] antialiased selection:bg-amber-200 selection:text-gray-900">
+
+  <!-- ==================== TOP ANNOUNCEMENT & TRUST BAR ==================== -->
+  <div class="bg-[#111827] text-white text-xs sm:text-sm py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 font-medium mx-auto sm:mx-0">
+        <span class="inline-flex h-2 w-2 rounded-full bg-amber-400 animate-pulse"></span>
+        <span>Save up to <strong>25% automatically</strong> on bulk orders (10+ items) • Use code <span class="bg-white/15 px-1.5 py-0.5 rounded font-mono text-amber-300">WELCOME10</span> for 10% off!</span>
+      </div>
+      <div class="hidden md:flex items-center gap-5 text-gray-300 text-xs">
+        <span>Free Shipping over $100</span>
+        <span>•</span>
+        <button onclick="openQuoteModal('Branded Apparel')" class="text-amber-400 hover:text-amber-300 font-semibold underline underline-offset-2">
+          Need 50+ Units? Get a 60-Sec Quote →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY HEADER & NAVIGATION ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gray-200/80 shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20 gap-3">
+        
+        <!-- Mobile Menu Button & Brand Logo -->
+        <div class="flex items-center gap-2.5">
+          <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Open Navigation Menu" class="lg:hidden p-2.5 -ml-2 rounded-xl text-gray-700 hover:bg-gray-100 active:scale-95 transition">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+
+          <a href="#" onclick="resetShopFilters()" class="flex items-center gap-3 group">
+            <!-- Colombian Flag-Inspired Minimalist Studio Emblem -->
+            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#111827] flex flex-col overflow-hidden shadow-sm border border-gray-800 shrink-0 group-hover:scale-105 transition">
+              <div class="h-1/2 bg-amber-400 w-full"></div>
+              <div class="h-1/4 bg-blue-700 w-full"></div>
+              <div class="h-1/4 bg-red-600 w-full"></div>
+            </div>
+            <div class="leading-tight">
+              <span class="font-display font-extrabold text-base sm:text-lg tracking-tight text-gray-900 block">
+                COLOMBIA REPUBLIC
+              </span>
+              <span class="text-[11px] sm:text-xs font-semibold uppercase tracking-widest text-amber-600 block">
+                Custom Print Studio
+              </span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Desktop Live Search Bar -->
+        <div class="hidden md:flex flex-1 max-w-md mx-4">
+          <div class="relative w-full">
+            <input
+              type="text"
+              id="desktop-search"
+              oninput="handleSearch(this.value)"
+              placeholder="Search hoodies, Colombian towels, custom cakes, tumblers..."
+              class="w-full pl-10 pr-4 py-2.5 text-sm bg-gray-100/90 border border-transparent focus:bg-white focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 rounded-xl outline-none transition"
+            />
+            <svg class="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="8"/><path stroke-linecap="round" d="m21 21-4.3-4.3"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Action Buttons: Instant Bulk Quote + Cart Drawer Trigger -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button
+            onclick="openQuoteModal('Branded Apparel')"
+            class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-semibold bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100 active:scale-95 transition"
+          >
+            <svg class="w-4 h-4 text-amber-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+            </svg>
+            <span>Instant Bulk Quote</span>
+          </button>
+
+          <button
+            onclick="toggleCartDrawer(true)"
+            aria-label="Open Shopping Cart"
+            class="relative inline-flex items-center gap-2 px-3.5 sm:px-4 py-2.5 rounded-xl bg-[#111827] text-white text-sm font-semibold hover:bg-gray-800 active:scale-95 transition shadow-sm"
+          >
+            <svg class="w-5 h-5 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+            </svg>
+            <span class="hidden sm:inline">Cart</span>
+            <span id="header-cart-count" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 text-xs font-bold rounded-full bg-amber-500 text-gray-950">
+              0
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Search Input (Visible on < md screens) -->
+      <div class="md:hidden pb-3">
+        <div class="relative">
+          <input
+            type="text"
+            id="mobile-search"
+            oninput="handleSearch(this.value)"
+            placeholder="Search products, countries, or gifts..."
+            class="w-full pl-9 pr-4 py-2 text-sm bg-gray-100 rounded-xl border border-transparent focus:bg-white focus:border-amber-500 outline-none"
+          />
+          <svg class="w-4 h-4 text-gray-400 absolute left-3 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"/><path stroke-linecap="round" d="m21 21-4.3-4.3"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Horizontal Scrollable Category Navigation Strip -->
+      <nav aria-label="Product Categories" class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar py-2.5 border-t border-gray-100">
+        <button onclick="selectCategory('All')" data-cat="All" class="cat-pill active shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition bg-[#111827] text-white">
+          All Creations
+        </button>
+        <button onclick="selectCategory('Branded Apparel')" data-cat="Branded Apparel" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition bg-gray-100 text-gray-700 hover:bg-gray-200">
+          Branded Apparel
+        </button>
+        <button onclick="selectCategory('Latin America Heritage')" data-cat="Latin America Heritage" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition bg-gray-100 text-gray-700 hover:bg-gray-200">
+          🌎 Latin America Heritage
+        </button>
+        <button onclick="selectCategory('Home Decor')" data-cat="Home Decor" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition bg-gray-100 text-gray-700 hover:bg-gray-200">
+          Home & Artisan Decor
+        </button>
+        <button onclick="selectCategory('Promotional & Events')" data-cat="Promotional & Events" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition bg-gray-100 text-gray-700 hover:bg-gray-200">
+          Promo & Drinkware
+        </button>
+        <button onclick="selectCategory('Custom Cakes & Sweets')" data-cat="Custom Cakes & Sweets" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition bg-gray-100 text-gray-700 hover:bg-gray-200">
+          🎂 Cakes & 3D Gelatin
+        </button>
+        <a href="#workshops-section" class="shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition bg-emerald-50 text-emerald-800 border border-emerald-200 hover:bg-emerald-100">
+          Workshops & Classes
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== MOBILE SLIDE-OVER NAVIGATION DRAWER ==================== -->
+  <div id="mobile-drawer" class="fixed inset-0 z-50 hidden">
+    <div onclick="toggleMobileMenu()" class="fixed inset-0 bg-black/50 backdrop-blur-xs"></div>
+    <div class="relative w-80 max-w-[85vw] bg-white h-full shadow-2xl flex flex-col justify-between p-5 overflow-y-auto">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-gray-100">
+          <span class="font-display font-extrabold text-base text-gray-900">COLOMBIA REPUBLIC</span>
+          <button onclick="toggleMobileMenu()" class="p-2 rounded-xl text-gray-500 hover:bg-gray-100">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="mt-5 space-y-2">
+          <p class="text-xs font-bold uppercase tracking-wider text-gray-400 px-2">Shop Collections</p>
+          <button onclick="selectCategory('All'); toggleMobileMenu();" class="w-full text-left px-3 py-2.5 rounded-xl font-semibold text-gray-800 hover:bg-amber-50 flex justify-between items-center">
+            <span>All Ready-to-Customize</span><span>→</span>
+          </button>
+          <button onclick="selectCategory('Branded Apparel'); toggleMobileMenu();" class="w-full text-left px-3 py-2.5 rounded-xl font-medium text-gray-700 hover:bg-amber-50">
+            Branded Apparel & Family Sets
+          </button>
+          <button onclick="selectCategory('Latin America Heritage'); toggleMobileMenu();" class="w-full text-left px-3 py-2.5 rounded-xl font-medium text-gray-700 hover:bg-amber-50">
+            Latin America Heritage (6 Countries)
+          </button>
+          <button onclick="selectCategory('Home Decor'); toggleMobileMenu();" class="w-full text-left px-3 py-2.5 rounded-xl font-medium text-gray-700 hover:bg-amber-50">
+            Home Decor & Artisan Towels
+          </button>
+          <button onclick="selectCategory('Promotional & Events'); toggleMobileMenu();" class="w-full text-left px-3 py-2.5 rounded-xl font-medium text-gray-700 hover:bg-amber-50">
+            Corporate Promo & Tumblers
+          </button>
+          <button onclick="selectCategory('Custom Cakes & Sweets'); toggleMobileMenu();" class="w-full text-left px-3 py-2.5 rounded-xl font-medium text-gray-700 hover:bg-amber-50">
+            Custom Cakes & 3D Gelatin Art
+          </button>
+        </div>
+
+        <div class="mt-6 pt-5 border-t border-gray-100 space-y-2.5">
+          <p class="text-xs font-bold uppercase tracking-wider text-gray-400 px-2">Services & Studio</p>
+          <button onclick="toggleMobileMenu(); openQuoteModal('Branded Apparel');" class="w-full py-3 px-4 rounded-xl bg-amber-500 text-gray-950 font-bold text-sm shadow-xs text-center">
+            Get a 60-Second Bulk Quote
+          </button>
+          <a href="#workshops-section" onclick="toggleMobileMenu()" class="block w-full py-3 px-4 rounded-xl bg-gray-100 text-gray-900 font-semibold text-sm text-center">
+            Book In-Person Print Classes
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-4 border-t border-gray-100 text-xs text-gray-500">
+        <p class="font-semibold text-gray-800">Follow @colombiarepublic.co</p>
+        <p class="mt-0.5">Fast nationwide shipping & local studio pickup.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== HIGH-CONVERTING HERO SECTION ==================== -->
+  <section class="relative overflow-hidden bg-white border-b border-gray-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 lg:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left Copy & Dual CTAs -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-amber-50 border border-amber-200/80 text-amber-900 text-xs sm:text-sm font-semibold">
+            <span class="px-1.5 py-0.5 rounded bg-amber-500 text-white text-[10px] font-bold uppercase">New</span>
+            <span>No Minimums on Single Pieces • Up to 25% Off Bulk Orders</span>
+          </div>
+
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[54px] tracking-tight text-[#111827] leading-[1.12]">
+            Custom Apparel, Merch & Event Creations—<span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-600 via-amber-500 to-blue-700">Built to Stand Out.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-gray-600 max-w-2xl leading-relaxed">
+            From embroidered corporate polos and trade show tumblers to vibrant Latin American heritage home decor, family birthday shirts, and bespoke 3D gelatin cakes—customize online in seconds or price your bulk order instantly.
+          </p>
+
+          <!-- Dual High-Throughput CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
+            <a href="#shop-catalog" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-[#111827] text-white font-bold text-base hover:bg-gray-800 active:scale-[0.99] transition shadow-lg shadow-gray-900/15">
+              <span>Shop Ready-to-Customize</span>
+              <svg class="w-5 h-5 text-amber-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+
+            <button onclick="openQuoteModal('Branded Apparel')" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-amber-400 text-gray-950 font-bold text-base hover:bg-amber-300 active:scale-[0.99] transition shadow-md shadow-amber-500/20">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+              <span>Get a 60-Second Quote</span>
+            </button>
+          </div>
+
+          <!-- Throughput & Trust Strip -->
+          <div class="pt-4 grid grid-cols-2 sm:grid-cols-4 gap-3 border-t border-gray-100 text-xs sm:text-sm">
+            <div class="flex items-center gap-2 font-semibold text-gray-800">
+              <span class="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">✓</span>
+              <span>No Minimums</span>
+            </div>
+            <div class="flex items-center gap-2 font-semibold text-gray-800">
+              <span class="w-6 h-6 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">⚡</span>
+              <span>Fast Turnaround</span>
+            </div>
+            <div class="flex items-center gap-2 font-semibold text-gray-800">
+              <span class="w-6 h-6 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center shrink-0">%</span>
+              <span>Bulk Tier Pricing</span>
+            </div>
+            <div class="flex items-center gap-2 font-semibold text-gray-800">
+              <span class="w-6 h-6 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center shrink-0">✦</span>
+              <span>Free Art Check</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Interactive Studio Showcase Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-[#FAFAFA] rounded-3xl p-5 sm:p-6 border border-gray-200/90 shadow-xl shadow-gray-200/50 space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-wider text-gray-500">Quick-Jump Pathways</span>
+              <span class="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">Studio Open • Shipping Daily</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <!-- Pathway 1: Corporate & Events -->
+              <button onclick="selectCategory('Branded Apparel'); scrollToShop();" class="text-left p-4 rounded-2xl bg-white border border-gray-200/80 hover:border-amber-400 hover:shadow-md transition group">
+                <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-3 group-hover:scale-110 transition">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                </div>
+                <p class="font-display font-bold text-sm text-gray-900">Corporate & Teams</p>
+                <p class="text-xs text-gray-500 mt-0.5">Polos, hoodies & swag</p>
+              </button>
+
+              <!-- Pathway 2: Latin America Heritage -->
+              <button onclick="selectCategory('Latin America Heritage'); scrollToShop();" class="text-left p-4 rounded-2xl bg-white border border-gray-200/80 hover:border-blue-500 hover:shadow-md transition group">
+                <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center mb-3 group-hover:scale-110 transition">
+                  <span class="text-lg">🇨🇴</span>
+                </div>
+                <p class="font-display font-bold text-sm text-gray-900">Latin Heritage</p>
+                <p class="text-xs text-gray-500 mt-0.5">6 countries pride gear</p>
+              </button>
+
+              <!-- Pathway 3: Home & Artisan Towels -->
+              <button onclick="selectCategory('Home Decor'); scrollToShop();" class="text-left p-4 rounded-2xl bg-white border border-gray-200/80 hover:border-emerald-500 hover:shadow-md transition group">
+                <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-3 group-hover:scale-110 transition">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+                </div>
+                <p class="font-display font-bold text-sm text-gray-900">Artisan Home</p>
+                <p class="text-xs text-gray-500 mt-0.5">Towels, pillows & canvas</p>
+              </button>
+
+              <!-- Pathway 4: Cakes & Gelatin Art -->
+              <button onclick="selectCategory('Custom Cakes & Sweets'); scrollToShop();" class="text-left p-4 rounded-2xl bg-white border border-gray-200/80 hover:border-rose-400 hover:shadow-md transition group">
+                <div class="w-10 h-10 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center mb-3 group-hover:scale-110 transition">
+                  <span class="text-lg">🎂</span>
+                </div>
+                <p class="font-display font-bold text-sm text-gray-900">Cakes & 3D Gelatin</p>
+                <p class="text-xs text-gray-500 mt-0.5">Custom event centerpieces</p>
+              </button>
+            </div>
+
+            <!-- Live Bulk Tier Preview Banner -->
+            <div class="p-3.5 rounded-2xl bg-[#111827] text-white flex items-center justify-between gap-3">
+              <div>
+                <p class="text-xs font-bold text-amber-400">AUTOMATIC VOLUME SAVINGS</p>
+                <p class="text-xs text-gray-300 mt-0.5">10+ items: <strong>15% OFF</strong> • 25+ items: <strong>25% OFF</strong></p>
+              </div>
+              <button onclick="openQuoteModal('Branded Apparel')" class="shrink-0 px-3 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-semibold transition">
+                Calculate →
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== INTERACTIVE READY-TO-CUSTOMIZE SHOP ==================== -->
+  <main id="shop-catalog" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+    
+    <!-- Section Header & Active Filter Controls -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-600">Instant Online Studio</span>
+        <h2 id="catalog-heading" class="font-display font-extrabold text-2xl sm:text-3xl text-gray-900 mt-1">
+          All Ready-to-Customize Products
+        </h2>
+        <p id="catalog-subheading" class="text-sm text-gray-600 mt-1">
+          Select options, add personalization notes, and add straight to your cart—no page reloads.
+        </p>
+      </div>
+
+      <!-- Country Filter Pill Bar (Shows prominently when All or Latin America Heritage is active) -->
+      <div class="flex flex-wrap items-center gap-2">
+        <span class="text-xs font-semibold text-gray-500 mr-1">Heritage Filter:</span>
+        <button onclick="toggleCountryFilter('All')" data-country="All" class="country-chip px-2.5 py-1 rounded-lg text-xs font-semibold bg-gray-900 text-white">All</button>
+        <button onclick="toggleCountryFilter('Colombia')" data-country="Colombia" class="country-chip px-2.5 py-1 rounded-lg text-xs font-semibold bg-white border border-gray-200 hover:border-amber-400">🇨🇴 Colombia</button>
+        <button onclick="toggleCountryFilter('Mexico')" data-country="Mexico" class="country-chip px-2.5 py-1 rounded-lg text-xs font-semibold bg-white border border-gray-200 hover:border-emerald-500">🇲🇽 Mexico</button>
+        <button onclick="toggleCountryFilter('Brazil')" data-country="Brazil" class="country-chip px-2.5 py-1 rounded-lg text-xs font-semibold bg-white border border-gray-200 hover:border-emerald-500">🇧🇷 Brazil</button>
+        <button onclick="toggleCountryFilter('Argentina')" data-country="Argentina" class="country-chip px-2.5 py-1 rounded-lg text-xs font-semibold bg-white border border-gray-200 hover:border-blue-400">🇦🇷 Argentina</button>
+        <button onclick="toggleCountryFilter('Chile')" data-country="Chile" class="country-chip px-2.5 py-1 rounded-lg text-xs font-semibold bg-white border border-gray-200 hover:border-red-500">🇨🇱 Chile</button>
+        <button onclick="toggleCountryFilter('Bolivia')" data-country="Bolivia" class="country-chip px-2.5 py-1 rounded-lg text-xs font-semibold bg-white border border-gray-200 hover:border-amber-500">🇧🇴 Bolivia</button>
+      </div>
+    </div>
+
+    <!-- Product Grid -->
+    <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+      <!-- Populated dynamically via JS for instant, lag-free interaction -->
+    </div>
+
+    <!-- Empty Search State -->
+    <div id="empty-state" class="hidden text-center py-16 bg-white rounded-3xl border border-gray-200">
+      <p class="text-lg font-bold text-gray-900">No matching custom products found</p>
+      <p class="text-sm text-gray-500 mt-1">Try clearing your search or request a 100% bespoke item via our 60-second quote builder.</p>
+      <div class="mt-5 flex justify-center gap-3">
+        <button onclick="resetShopFilters()" class="px-5 py-2.5 rounded-xl bg-gray-900 text-white text-sm font-semibold">Reset Filters</button>
+        <button onclick="openQuoteModal('Custom Project')" class="px-5 py-2.5 rounded-xl bg-amber-400 text-gray-950 text-sm font-semibold">Request Custom Quote</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- ==================== INTERACTIVE 60-SECOND BULK QUOTE CALCULATOR SECTION ==================== -->
+  <section id="bulk-quote-section" class="bg-[#111827] text-white py-14 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        
+        <div class="lg:col-span-5 space-y-5">
+          <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold uppercase tracking-wider">
+            B2B & Event Throughput Engine
+          </span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl leading-tight">
+            Instant Bulk & Custom Project Estimator
+          </h2>
+          <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+            Skip the back-and-forth emails. Slide your quantity, choose your print method, and see live volume pricing immediately—then lock in your quote in one click.
+          </p>
+          <ul class="space-y-3 text-sm text-gray-300">
+            <li class="flex items-center gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xs">✓</span>
+              <span>Free digital mockup proof within 4 business hours</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xs">✓</span>
+              <span>Rush 48-hour event turnaround available</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xs">✓</span>
+              <span>Dedicated bilingual (English / Español) print specialist</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Live Interactive Calculator Card -->
+        <div class="lg:col-span-7 bg-white text-gray-900 rounded-3xl p-6 sm:p-8 shadow-2xl">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-gray-500 mb-1.5">1. Service Category</label>
+              <select id="inline-quote-service" onchange="updateInlineQuote()" class="w-full p-3 rounded-xl bg-gray-100 border border-gray-200 font-semibold text-sm focus:border-amber-500 outline-none">
+                <option value="apparel" data-base="22">Branded Apparel (Tees, Polos, Hoodies)</option>
+                <option value="drinkware" data-base="18">Engraved Tumblers & Drinkware</option>
+                <option value="giveaways" data-base="12">Trade Show Giveaways & Totes</option>
+                <option value="decor" data-base="26">Custom Towels & Home Decor</option>
+                <option value="cakes" data-base="65">Custom Event Cakes & 3D Gelatin</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-gray-500 mb-1.5">2. Decoration Method</label>
+              <select id="inline-quote-method" onchange="updateInlineQuote()" class="w-full p-3 rounded-xl bg-gray-100 border border-gray-200 font-semibold text-sm focus:border-amber-500 outline-none">
+                <option value="dtf" data-mult="1.0">Full-Color DTF / Screen Print</option>
+                <option value="embroidery" data-mult="1.18">3D Puff / Classic Embroidery (+18%)</option>
+                <option value="laser" data-mult="1.12">Precision Laser Engraving (+12%)</option>
+                <option value="artisan" data-mult="1.05">Handcrafted Culinary / Sublimation</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="mt-6">
+            <div class="flex justify-between items-center mb-2">
+              <label for="inline-quote-qty" class="text-xs font-bold uppercase tracking-wider text-gray-500">3. Estimated Quantity</label>
+              <span class="px-3 py-1 rounded-lg bg-amber-100 text-amber-900 font-extrabold text-sm">
+                <span id="inline-qty-display">50</span> Units <span id="inline-tier-badge" class="text-xs font-semibold text-emerald-700 ml-1">(25% Bulk Tier)</span>
+              </span>
+            </div>
+            <input
+              type="range"
+              id="inline-quote-qty"
+              min="1"
+              max="500"
+              value="50"
+              oninput="updateInlineQuote()"
+              class="w-full h-2.5 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-amber-500"
+            />
+            <div class="flex justify-between text-[11px] text-gray-400 font-medium mt-1">
+              <span>1 pc</span>
+              <span>25 pcs (25% off)</span>
+              <span>100 pcs (32% off)</span>
+              <span>500+ pcs (40% off)</span>
+            </div>
+          </div>
+
+          <!-- Instant Price Output Box -->
+          <div class="mt-6 p-5 rounded-2xl bg-[#FAFAFA] border border-gray-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <p class="text-xs font-semibold text-gray-500">Estimated Unit Price</p>
+              <p class="font-display font-extrabold text-2xl sm:text-3xl text-gray-900">
+                $<span id="inline-unit-price">16.50</span> <span class="text-xs font-normal text-gray-500">/ unit</span>
+              </p>
+            </div>
+            <div class="sm:text-right">
+              <p class="text-xs font-semibold text-gray-500">Estimated Project Total</p>
+              <p class="font-display font-extrabold text-2xl sm:text-3xl text-emerald-700">
+                $<span id="inline-total-price">825.00</span>
+              </p>
+            </div>
+            <button onclick="transferInlineQuoteToModal()" class="px-6 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-gray-950 font-bold text-sm shadow-sm transition shrink-0">
+              Lock In Quote →
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== IN-PERSON CLASSES & 1-ON-1 WORKSHOPS SECTION ==================== -->
+  <section id="workshops-section" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="text-xs font-bold uppercase tracking-widest text-emerald-700">Hands-On Studio Learning</span>
+      <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-gray-900 mt-1">
+        In-Person Print & Culinary Art Workshops
+      </h2>
+      <p class="text-sm sm:text-base text-gray-600 mt-2">
+        Master custom apparel pressing, sublimation, or 3D floral gelatin art in our studio. Reserve your spot online in 30 seconds.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+      <!-- Group Workshop Card -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-gray-200/90 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 text-xs font-bold">Small Group Session (Max 6)</span>
+            <span class="font-display font-extrabold text-2xl text-gray-900">$75 <span class="text-xs font-normal text-gray-500">/ person</span></span>
+          </div>
+          <h3 class="font-display font-bold text-xl text-gray-900">Weekend Group Studio Workshop</h3>
+          <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+            Ideal for beginners, hobbyists, and creative outings. Includes all blank garments/materials, heat-press & DTF transfer training, and you take home 2 custom pieces you made yourself.
+          </p>
+          <ul class="mt-4 space-y-2 text-xs sm:text-sm text-gray-700">
+            <li>• Saturdays 10:00 AM – 1:00 PM (3 Hours)</li>
+            <li>• All blank tees, totes & transfer supplies included</li>
+            <li>• Certificate of completion + wholesale supplier guide</li>
+          </ul>
+        </div>
+        <button onclick="openBookingModal('Weekend Group Studio Workshop ($75/person)')" class="mt-6 w-full py-3.5 px-5 rounded-xl bg-[#111827] hover:bg-gray-800 text-white font-bold text-sm transition">
+          Reserve Group Workshop Seat
+        </button>
+      </div>
+
+      <!-- Private 1-on-1 Instruction Card -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-amber-400/80 shadow-sm hover:shadow-lg transition flex flex-col justify-between relative">
+        <span class="absolute -top-3 right-6 px-3 py-0.5 rounded-full bg-amber-400 text-gray-950 text-xs font-extrabold uppercase">Most Popular for Entrepreneurs</span>
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span class="px-3 py-1 rounded-full bg-amber-50 text-amber-900 text-xs font-bold">Private 1-on-1 Intensive</span>
+            <span class="font-display font-extrabold text-2xl text-gray-900">$165 <span class="text-xs font-normal text-gray-500">/ session</span></span>
+          </div>
+          <h3 class="font-display font-bold text-xl text-gray-900">Private 1-on-1 Business & Craft Mastery</h3>
+          <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+            Tailored exclusively to your goals—launch your own custom apparel brand, master multi-color sublimation & embroidery setup, or learn 3D gelatin cake sculpting step-by-step.
+          </p>
+          <ul class="mt-4 space-y-2 text-xs sm:text-sm text-gray-700">
+            <li>• Flexible Weekday or Sunday 3.5-Hour Private Slot</li>
+            <li>• Bring your own equipment or train on studio machines</li>
+            <li>• Includes 30-day post-class WhatsApp/email mentor support</li>
+          </ul>
+        </div>
+        <button onclick="openBookingModal('Private 1-on-1 Business & Craft Mastery ($165/session)')" class="mt-6 w-full py-3.5 px-5 rounded-xl bg-amber-500 hover:bg-amber-400 text-gray-950 font-bold text-sm transition">
+          Schedule 1-on-1 Session
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CLEANED-UP FOOTER & REAL SOCIAL LINKS ==================== -->
+  <footer class="bg-white border-t border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        
+        <!-- Brand Info -->
+        <div class="space-y-3">
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-lg bg-[#111827] flex flex-col overflow-hidden">
+              <div class="h-1/2 bg-amber-400"></div>
+              <div class="h-1/4 bg-blue-700"></div>
+              <div class="h-1/4 bg-red-600"></div>
+            </div>
+            <span class="font-display font-extrabold text-base text-gray-900">COLOMBIA REPUBLIC</span>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">
+            Custom apparel printing, Latin American heritage decor, corporate swag, and bespoke event cakes crafted with pride and precision.
+          </p>
+          <!-- Verified Real Social Links -->
+          <div class="flex flex-wrap items-center gap-2 pt-2">
+            <a href="https://www.instagram.com/colombiarepublic.co" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-gray-100 hover:bg-amber-100 text-xs font-semibold text-gray-800 transition">
+              Instagram @colombiarepublic.co
+            </a>
+            <a href="https://www.tiktok.com/@americalatinosunidos" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-gray-100 hover:bg-amber-100 text-xs font-semibold text-gray-800 transition">
+              TikTok @americalatinosunidos
+            </a>
+            <a href="https://www.facebook.com/AmericaLatinosUnidos" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-gray-100 hover:bg-amber-100 text-xs font-semibold text-gray-800 transition">
+              Facebook /AmericaLatinosUnidos
+            </a>
+          </div>
+        </div>
+
+        <!-- Shop Links -->
+        <div>
+          <h4 class="font-display font-bold text-sm uppercase tracking-wider text-gray-900 mb-3">Shop Categories</h4>
+          <ul class="space-y-2 text-sm text-gray-600">
+            <li><button onclick="selectCategory('Branded Apparel'); scrollToShop();" class="hover:text-amber-600">Branded Apparel & Hoodies</button></li>
+            <li><button onclick="selectCategory('Latin America Heritage'); scrollToShop();" class="hover:text-amber-600">Latin America Heritage Gear</button></li>
+            <li><button onclick="selectCategory('Home Decor'); scrollToShop();" class="hover:text-amber-600">Artisan Towels & Pillows</button></li>
+            <li><button onclick="selectCategory('Promotional & Events'); scrollToShop();" class="hover:text-amber-600">Tumblers & Event Swag</button></li>
+            <li><button onclick="selectCategory('Custom Cakes & Sweets'); scrollToShop();" class="hover:text-amber-600">Custom Cakes & 3D Gelatin</button></li>
+          </ul>
+        </div>
+
+        <!-- Business & Studio -->
+        <div>
+          <h4 class="font-display font-bold text-sm uppercase tracking-wider text-gray-900 mb-3">Services & Studio</h4>
+          <ul class="space-y-2 text-sm text-gray-600">
+            <li><button onclick="openQuoteModal('Branded Apparel')" class="hover:text-amber-600">60-Second Bulk Quote</button></li>
+            <li><a href="#workshops-section" class="hover:text-amber-600">In-Person Print Classes</a></li>
+            <li><button onclick="toggleCartDrawer(true)" class="hover:text-amber-600">View Cart & Bulk Discounts</button></li>
+            <li><span class="text-gray-400">Hablamos Español • English Support</span></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div>
+          <h4 class="font-display font-bold text-sm uppercase tracking-wider text-gray-900 mb-3">Get 10% Off + VIP Drops</h4>
+          <p class="text-sm text-gray-600 mb-3">Join 3,500+ business owners and heritage lovers for seasonal specials.</p>
+          <form onsubmit="handleNewsletterSubmit(event)" class="flex gap-2">
+            <input type="email" required placeholder="Enter your email" class="w-full px-3.5 py-2.5 rounded-xl bg-gray-100 text-sm border border-transparent focus:bg-white focus:border-amber-500 outline-none" />
+            <button type="submit" class="px-4 py-2.5 rounded-xl bg-[#111827] text-white text-sm font-bold hover:bg-gray-800 shrink-0">
+              Join
+            </button>
+          </form>
+          <p id="newsletter-msg" class="hidden text-xs font-semibold text-emerald-700 mt-2">
+            ✓ Welcome! Use code WELCOME10 at checkout for 10% off.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="mt-10 pt-6 border-t border-gray-100 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-500">
+        <p>© 2026 Colombia Republic Custom Print. All rights reserved.</p>
+        <p>Fast Mobile Checkout • Secure Encryption • 100% Custom Satisfaction Guarantee</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== SLIDE-OVER SHOPPING CART & 2-STEP CHECKOUT DRAWER ==================== -->
+  <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+    <div onclick="toggleCartDrawer(false)" class="fixed inset-0 bg-black/50 backdrop-blur-xs"></div>
+    <div class="fixed inset-y-0 right-0 w-full max-w-md bg-white shadow-2xl flex flex-col animate-slide-in">
+      
+      <!-- Drawer Header -->
+      <div class="px-5 py-4 border-b border-gray-200 flex items-center justify-between bg-white">
+        <div class="flex items-center gap-2">
+          <h3 class="font-display font-extrabold text-lg text-gray-900" id="cart-drawer-title">Your Studio Cart</h3>
+          <span id="drawer-item-badge" class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 text-xs font-bold">0</span>
+        </div>
+        <button onclick="toggleCartDrawer(false)" class="p-2 rounded-xl text-gray-500 hover:bg-gray-100">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Free Shipping & Bulk Tier Progress Banner -->
+      <div class="px-5 py-3 bg-amber-50/80 border-b border-amber-100 space-y-2">
+        <div class="flex justify-between text-xs font-semibold text-gray-800">
+          <span id="shipping-progress-text">Add $100.00 more for FREE Shipping</span>
+          <span id="bulk-tier-status" class="text-emerald-700 font-bold"></span>
+        </div>
+        <div class="w-full h-2 bg-gray-200 rounded-full overflow-hidden">
+          <div id="shipping-progress-bar" class="h-full bg-amber-500 transition-all duration-300" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <!-- STEP 1: CART ITEMS LIST -->
+      <div id="cart-step-1" class="flex-1 overflow-y-auto p-5 space-y-4">
+        <div id="cart-items-container" class="space-y-3">
+          <!-- Cart items injected here -->
+        </div>
+      </div>
+
+      <!-- STEP 2: STREAMLINED CHECKOUT FORM -->
+      <form id="cart-step-2" onsubmit="completeOrderCheckout(event)" class="hidden flex-1 overflow-y-auto p-5 space-y-4">
+        <button type="button" onclick="setCheckoutStep(1)" class="text-xs font-bold text-amber-700 hover:underline flex items-center gap-1">
+          ← Back to Cart Items
+        </button>
+        <h4 class="font-display font-bold text-base text-gray-900">Express Delivery & Artwork Confirmation</h4>
+
+        <div class="space-y-3">
+          <div>
+            <label class="block text-xs font-semibold text-gray-700 mb-1">Full Name *</label>
+            <input type="text" id="chk-name" required placeholder="Camila Restrepo" class="w-full px-3.5 py-2.5 rounded-xl bg-gray-100 text-sm border border-transparent focus:bg-white focus:border-amber-500 outline-none" />
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold text-gray-700 mb-1">Email *</label>
+              <input type="email" id="chk-email" required placeholder="camila@company.com" class="w-full px-3.5 py-2.5 rounded-xl bg-gray-100 text-sm border border-transparent focus:bg-white focus:border-amber-500 outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-gray-700 mb-1">Phone / WhatsApp *</label>
+              <input type="tel" id="chk-phone" required placeholder="(555) 234-5678" class="w-full px-3.5 py-2.5 rounded-xl bg-gray-100 text-sm border border-transparent focus:bg-white focus:border-amber-500 outline-none" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-gray-700 mb-1">Fulfillment Method *</label>
+            <select id="chk-delivery" class="w-full px-3.5 py-2.5 rounded-xl bg-gray-100 text-sm font-medium outline-none">
+              <option value="Standard Nationwide Shipping">Standard Nationwide Shipping</option>
+              <option value="Rush Event Shipping (2-3 Days)">Rush Event Shipping (2-3 Business Days)</option>
+              <option value="Local Studio Pickup (Free)">Local Studio Pickup (Free)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-gray-700 mb-1">Shipping Address / Event Date Notes</label>
+            <textarea id="chk-address" rows="2" required placeholder="Street address, City, State, ZIP (and event date if ordering cakes/merch)" class="w-full px-3.5 py-2.5 rounded-xl bg-gray-100 text-sm border border-transparent focus:bg-white focus:border-amber-500 outline-none"></textarea>
+          </div>
+        </div>
+
+        <button type="submit" class="w-full py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm shadow-md transition">
+          Place Custom Order & Generate Receipt
+        </button>
+      </form>
+
+      <!-- STEP 3: INSTANT ORDER RECEIPT -->
+      <div id="cart-step-3" class="hidden flex-1 overflow-y-auto p-5 space-y-4">
+        <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-center">
+          <div class="w-10 h-10 rounded-full bg-emerald-600 text-white flex items-center justify-center mx-auto mb-2 font-bold">✓</div>
+          <h4 class="font-display font-extrabold text-lg text-emerald-950">Order Confirmed!</h4>
+          <p class="text-xs text-emerald-800 mt-1">Our print team will text/email your digital mockup proof shortly.</p>
+        </div>
+
+        <pre id="order-receipt-box" class="p-4 rounded-2xl bg-gray-900 text-gray-100 text-xs font-mono whitespace-pre-wrap leading-relaxed overflow-x-auto"></pre>
+
+        <div class="flex gap-2">
+          <button onclick="copyOrderReceipt()" class="flex-1 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-gray-950 font-bold text-xs">
+            Copy Receipt Summary
+          </button>
+          <button onclick="resetAfterOrder()" class="flex-1 py-3 rounded-xl bg-gray-100 hover:bg-gray-200 text-gray-900 font-bold text-xs">
+            Continue Shopping
+          </button>
+        </div>
+      </div>
+
+      <!-- Drawer Footer Totals & Promo Input -->
+      <div id="cart-footer" class="p-5 border-t border-gray-200 bg-gray-50 space-y-3">
+        <!-- Promo Code Bar -->
+        <div class="flex gap-2">
+          <input type="text" id="promo-input" placeholder="Promo code (try WELCOME10)" class="flex-1 px-3 py-2 rounded-xl bg-white border border-gray-200 text-xs uppercase font-semibold outline-none focus:border-amber-500" />
+          <button type="button" onclick="applyPromoCode()" class="px-3.5 py-2 rounded-xl bg-gray-900 text-white text-xs font-bold hover:bg-gray-800">
+            Apply
+          </button>
+        </div>
+        <p id="promo-feedback" class="hidden text-xs font-semibold"></p>
+
+        <div class="space-y-1 text-xs text-gray-600">
+          <div class="flex justify-between">
+            <span>Subtotal</span>
+            <span class="font-semibold text-gray-900">$<span id="cart-subtotal">0.00</span></span>
+          </div>
+          <div id="bulk-discount-row" class="hidden justify-between text-emerald-700 font-semibold">
+            <span id="bulk-discount-label">Bulk Volume Discount</span>
+            <span>-$<span id="cart-bulk-discount">0.00</span></span>
+          </div>
+          <div id="promo-discount-row" class="hidden justify-between text-amber-700 font-semibold">
+            <span>Promo Code (WELCOME10)</span>
+            <span>-$<span id="cart-promo-discount">0.00</span></span>
+          </div>
+          <div class="flex justify-between">
+            <span>Estimated Shipping</span>
+            <span id="cart-shipping" class="font-semibold text-gray-900">$8.95</span>
+          </div>
+          <div class="flex justify-between text-base font-display font-extrabold text-gray-900 pt-2 border-t border-gray-200">
+            <span>Estimated Total</span>
+            <span>$<span id="cart-total">0.00</span></span>
+          </div>
+        </div>
+
+        <button id="proceed-checkout-btn" onclick="setCheckoutStep(2)" disabled class="w-full py-3.5 rounded-xl bg-[#111827] disabled:bg-gray-300 disabled:cursor-not-allowed hover:bg-gray-800 text-white font-bold text-sm shadow-md transition">
+          Proceed to Express Checkout →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== QUICK-CUSTOMIZE PRODUCT MODAL ==================== -->
+  <div id="customize-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+    <div onclick="closeCustomizeModal()" class="fixed inset-0 bg-black/60 backdrop-blur-xs"></div>
+    <div class="relative w-full max-w-lg bg-white rounded-3xl shadow-2xl overflow-hidden animate-modal max-h-[92vh] flex flex-col">
+      <div class="px-6 py-4 border-b border-gray-100 flex items-center justify-between">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-600" id="modal-prod-category">Category</span>
+        <button onclick="closeCustomizeModal()" class="p-1.5 rounded-xl text-gray-400 hover:bg-gray-100 hover:text-gray-700">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="p-6 overflow-y-auto space-y-5">
+        <div class="flex items-center gap-4">
+          <div id="modal-prod-visual" class="w-20 h-20 rounded-2xl bg-gray-100 flex items-center justify-center shrink-0 p-2 border border-gray-200"></div>
+          <div>
+            <h3 id="modal-prod-title" class="font-display font-extrabold text-xl text-gray-900">Product Title</h3>
+            <p class="text-lg font-bold text-amber-600 mt-0.5">$<span id="modal-prod-price">0.00</span> <span class="text-xs font-normal text-gray-500">/ unit (Bulk discounts apply in cart)</span></p>
+          </div>
+        </div>
+
+        <p id="modal-prod-desc" class="text-sm text-gray-600 leading-relaxed"></p>
+
+        <!-- Dynamic Variant Options -->
+        <div id="modal-size-group">
+          <label class="block text-xs font-bold uppercase tracking-wider text-gray-500 mb-2" id="modal-option-label">Select Size / Variant</label>
+          <div id="modal-size-pills" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <div id="modal-color-group">
+          <label class="block text-xs font-bold uppercase tracking-wider text-gray-500 mb-2">Select Color / Heritage Theme</label>
+          <div id="modal-color-pills" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <!-- Custom Text / Logo Note -->
+        <div>
+          <label for="modal-custom-note" class="block text-xs font-bold uppercase tracking-wider text-gray-500 mb-1.5">
+            Personalization Text / Logo Instructions (Optional)
+          </label>
+          <input
+            type="text"
+            id="modal-custom-note"
+            placeholder="e.g., Add 'Familia Gómez 2026', chest logo, or cake inscription..."
+            class="w-full px-3.5 py-2.5 rounded-xl bg-gray-100 text-sm border border-transparent focus:bg-white focus:border-amber-500 outline-none"
+          />
+        </div>
+
+        <!-- Quantity Selector -->
+        <div class="flex items-center justify-between pt-2">
+          <span class="text-xs font-bold uppercase tracking-wider text-gray-500">Quantity</span>
+          <div class="flex items-center gap-3 bg-gray-100 rounded-xl p-1">
+            <button type="button" onclick="adjustModalQty(-1)" class="w-8 h-8 rounded-lg bg-white font-bold text-gray-800 shadow-2xs hover:bg-gray-50">-</button>
+            <span id="modal-qty-val" class="w-8 text-center font-bold text-sm">1</span>
+            <button type="button" onclick="adjustModalQty(1)" class="w-8 h-8 rounded-lg bg-white font-bold text-gray-800 shadow-2xs hover:bg-gray-50">+</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="p-5 border-t border-gray-100 bg-gray-50">
+        <button onclick="confirmModalAddToCart()" class="w-full py-3.5 rounded-xl bg-[#111827] hover:bg-gray-800 text-white font-bold text-sm shadow-md transition">
+          Add Customized Item to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 60-SECOND BULK QUOTE MODAL ==================== -->
+  <div id="quote-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+    <div onclick="closeQuoteModal()" class="fixed inset-0 bg-black/60 backdrop-blur-xs"></div>
+    <div class="relative w-full max-w-lg bg-white rounded-3xl shadow-2xl overflow-hidden animate-modal max-h-[92vh] flex flex-col">
+      <div class="px-6 py-4 bg-[#111827] text-white flex items-center justify-between">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">60-Second Estimator</span>
+          <h3 class="font-display font-extrabold text-lg">Lock In Your Custom Bulk Quote</h3>
+        </div>
+        <button onclick="closeQuoteModal()" class="p-1.5 rounded-xl text-gray-400 hover:bg-white/10 hover:text-white">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <form id="quote-modal-form" onsubmit="submitBulkQuote(event)" class="p-6 overflow-y-auto space-y-4">
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-gray-600 mb-1">Project Type</label>
+            <select id="modal-quote-service" onchange="recalcModalQuote()" class="w-full p-2.5 rounded-xl bg-gray-100 text-sm font-semibold outline-none">
+              <option value="Branded Apparel" data-base="22">Branded Apparel</option>
+              <option value="Engraved Drinkware" data-base="18">Engraved Drinkware</option>
+              <option value="Event Giveaways" data-base="12">Event Giveaways</option>
+              <option value="Home & Artisan Towels" data-base="26">Home & Artisan Towels</option>
+              <option value="Custom Cake / 3D Gelatin" data-base="65">Custom Cake / 3D Gelatin</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-gray-600 mb-1">Quantity</label>
+            <input type="number" id="modal-quote-qty" min="1" max="5000" value="30" oninput="recalcModalQuote()" class="w-full p-2.5 rounded-xl bg-gray-100 text-sm font-bold outline-none" />
+          </div>
+        </div>
+
+        <div class="p-3.5 rounded-2xl bg-amber-50 border border-amber-200 flex items-center justify-between">
+          <div>
+            <p class="text-xs font-semibold text-amber-900">Instant Volume Estimate</p>
+            <p class="text-xs text-amber-700" id="modal-quote-tier-text">25% Bulk Tier Applied</p>
+          </div>
+          <div class="text-right">
+            <p class="font-display font-extrabold text-xl text-gray-900">$<span id="modal-quote-total">495.00</span></p>
+            <p class="text-[11px] text-gray-600">($<span id="modal-quote-unit">16.50</span>/ea)</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-gray-700 mb-1">Your Name / Company *</label>
+            <input type="text" id="q-name" required placeholder="Carlos Mendoza / Apex Corp" class="w-full px-3.5 py-2.5 rounded-xl bg-gray-100 text-sm outline-none focus:border-amber-500 border border-transparent" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-gray-700 mb-1">Email or WhatsApp *</label>
+            <input type="text" id="q-contact" required placeholder="carlos@apex.com" class="w-full px-3.5 py-2.5 rounded-xl bg-gray-100 text-sm outline-none focus:border-amber-500 border border-transparent" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-gray-700 mb-1">Artwork & Event Date Details</label>
+          <textarea id="q-notes" rows="2" placeholder="Tell us your needed delivery date, garment colors, or logo placement..." class="w-full px-3.5 py-2.5 rounded-xl bg-gray-100 text-sm outline-none focus:border-amber-500 border border-transparent"></textarea>
+        </div>
+
+        <button type="submit" class="w-full py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-gray-950 font-bold text-sm shadow-md transition">
+          Send Quote & Request Free Mockup
+        </button>
+      </form>
+
+      <div id="quote-modal-success" class="hidden p-8 text-center space-y-3">
+        <div class="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto text-xl font-bold">✓</div>
+        <h4 class="font-display font-extrabold text-xl text-gray-900">Quote Request Locked In!</h4>
+        <p class="text-sm text-gray-600">We received your custom estimate and will reply within 4 business hours with a free digital proof.</p>
+        <button onclick="closeQuoteModal()" class="mt-2 px-6 py-2.5 rounded-xl bg-gray-900 text-white text-sm font-bold">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== IN-PERSON WORKSHOP BOOKING MODAL ==================== -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+    <div onclick="closeBookingModal()" class="fixed inset-0 bg-black/60 backdrop-blur-xs"></div>
+    <div class="relative w-full max-w-md bg-white rounded-3xl shadow-2xl overflow-hidden animate-modal">
+      <div class="px-6 py-4 border-b border-gray-100 flex items-center justify-between">
+        <h3 class="font-display font-extrabold text-lg text-gray-900">Reserve Studio Workshop</h3>
+        <button onclick="closeBookingModal()" class="p-1.5 rounded-xl text-gray-400 hover:bg-gray-100">✕</button>
+      </div>
+
+      <form id="booking-form" onsubmit="submitWorkshopBooking(event)" class="p-6 space-y-4">
+        <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-xs font-bold text-emerald-900" id="booking-track-label">
+          Selected Track
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-gray-700 mb-1">Preferred Session Date *</label>
+          <input type="date" required class="w-full px-3.5 py-2.5 rounded-xl bg-gray-100 text-sm outline-none" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-gray-700 mb-1">Participant Full Name *</label>
+          <input type="text" required placeholder="Valeria Torres" class="w-full px-3.5 py-2.5 rounded-xl bg-gray-100 text-sm outline-none" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-gray-700 mb-1">Email & Phone *</label>
+          <input type="text" required placeholder="valeria@email.com / (555) 987-6543" class="w-full px-3.5 py-2.5 rounded-xl bg-gray-100 text-sm outline-none" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-gray-700 mb-1">Focus Area</label>
+          <select class="w-full px-3.5 py-2.5 rounded-xl bg-gray-100 text-sm font-medium outline-none">
+            <option>Custom Apparel & Heat Press / DTF</option>
+            <option>Sublimation Mugs, Tumblers & Towels</option>
+            <option>3D Floral Gelatin & Event Cake Art</option>
+          </select>
+        </div>
+        <button type="submit" class="w-full py-3.5 rounded-xl bg-[#111827] hover:bg-gray-800 text-white font-bold text-sm">
+          Confirm Workshop Reservation
+        </button>
+      </form>
+
+      <div id="booking-success" class="hidden p-8 text-center space-y-3">
+        <div class="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto text-xl font-bold">✓</div>
+        <h4 class="font-display font-extrabold text-xl text-gray-900">Seat Reserved!</h4>
+        <p class="text-sm text-gray-600">We have sent your studio arrival details and supply checklist.</p>
+        <button onclick="closeBookingModal()" class="mt-2 px-6 py-2.5 rounded-xl bg-gray-900 text-white text-sm font-bold">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 pointer-events-none flex flex-col gap-2"></div>
+
+  <!-- ==================== APPLICATION LOGIC ==================== -->
+  <script>
+    /**
+     * Product Catalog Data
+     * Covers every core Colombia Republic offering: Branded Apparel, Home Decor,
+     * Latin America Heritage (Colombia, Mexico, Brazil, Argentina, Chile, Bolivia),
+     * Promotional & Events, and Custom Cakes & 3D Gelatin Art.
+     */
+    const PRODUCTS = [
+      {
+        id: 'cr-hoodie-01',
+        title: 'Heavyweight Custom Hoodie',
+        category: 'Branded Apparel',
+        country: 'All',
+        price: 38.00,
+        badge: 'Bestseller • Bulk Ready',
+        desc: '420gsm ring-spun cotton fleece hoodie ideal for corporate teams, family reunions, or custom streetwear drops. Supports puff print or chest embroidery.',
+        sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+        colors: ['Obsidian Black', 'Alabaster Cream', 'Mustard Gold', 'Navy Cobalt'],
+        svgType: 'hoodie',
+        accent: '#111827'
+      },
+      {
+        id: 'cr-polo-02',
+        title: 'Performance Embroidered Polo',
+        category: 'Branded Apparel',
+        country: 'All',
+        price: 28.00,
+        badge: 'Corporate Favorite',
+        desc: 'Breathable moisture-wicking pique polo with crisp left-chest high-stitch embroidery for staff uniforms and trade shows.',
+        sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+        colors: ['Midnight Navy', 'Crisp White', 'Charcoal', 'Emerald Green'],
+        svgType: 'polo',
+        accent: '#1D4ED8'
+      },
+      {
+        id: 'cr-crew-03',
+        title: 'Classic Crewneck Sweatshirt',
+        category: 'Branded Apparel',
+        country: 'All',
+        price: 32.00,
+        badge: 'No Minimum',
+        desc: 'Ultra-soft unisex crewneck sweatshirt built for vibrant full-color DTF graphics or minimalist monogram embroidery.',
+        sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+        colors: ['Heather Gray', 'Jet Black', 'Warm Sand', 'Royal Blue'],
+        svgType: 'crewneck',
+        accent: '#4B5563'
+      },
+      {
+        id: 'cr-tee-04',
+        title: "Men's & Women's Custom Tee",
+        category: 'Branded Apparel',
+        country: 'All',
+        price: 20.00,
+        badge: 'Top Value',
+        desc: '100% combed cotton tailored tee available in unisex and fitted women’s cuts. Crisp, wash-durable full-color print.',
+        sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
+        colors: ['White', 'Black', 'Colombian Yellow', 'Cobalt Blue'],
+        svgType: 'tee',
+        accent: '#D97706'
+      },
+      {
+        id: 'cr-cap-05',
+        title: 'Structured Snapback Cap',
+        category: 'Branded Apparel',
+        country: 'All',
+        price: 22.00,
+        badge: '3D Embroidery',
+        desc: '6-panel structured twill cap with custom raised 3D front logo embroidery and adjustable snap closure.',
+        sizes: ['One Size (Adjustable)'],
+        colors: ['Black/Gold', 'Navy/White', 'All Black', 'Stone'],
+        svgType: 'cap',
+        accent: '#111827'
+      },
+      {
+        id: 'cr-beanie-06',
+        title: 'Knit Embroidered Beanie',
+        category: 'Branded Apparel',
+        country: 'All',
+        price: 18.00,
+        badge: 'Event Swag',
+        desc: 'Soft ribbed acrylic cuff beanie with custom woven patch or direct front embroidery.',
+        sizes: ['One Size'],
+        colors: ['Charcoal', 'Black', 'Oatmeal', 'Burgundy'],
+        svgType: 'beanie',
+        accent: '#374151'
+      },
+      {
+        id: 'cr-fam-07',
+        title: 'Family Birthday Matching Tee',
+        category: 'Branded Apparel',
+        country: 'All',
+        price: 24.00,
+        badge: 'Custom Names & Ages',
+        desc: 'Coordinate the whole family! Add custom names, birthday milestone numbers, or party themes on every shirt.',
+        sizes: ['Youth S', 'Youth M', 'Adult S', 'Adult M', 'Adult L', 'Adult XL'],
+        colors: ['White', 'Black', 'Blush Pink', 'Sky Blue'],
+        svgType: 'tee',
+        accent: '#EC4899'
+      },
+      {
+        id: 'cr-her-colombia',
+        title: 'Colombia Heritage Pride Tee & Cap',
+        category: 'Latin America Heritage',
+        country: 'Colombia',
+        price: 26.00,
+        badge: '🇨🇴 Colombia Edition',
+        desc: 'Celebrate Colombian roots with custom coffee-region typography, tricolor accents, and optional family name on back.',
+        sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+        colors: ['Tricolor Gold', 'Obsidian Black', 'Crisp White'],
+        svgType: 'heritage',
+        flagColors: ['#FACC15', '#1D4ED8', '#DC2626'],
+        accent: '#FACC15'
+      },
+      {
+        id: 'cr-her-mexico',
+        title: 'Mexico Heritage Artisan Tee & Tote',
+        category: 'Latin America Heritage',
+        country: 'Mexico',
+        price: 26.00,
+        badge: '🇲🇽 Mexico Edition',
+        desc: 'Vibrant Mexican folk-inspired custom print with optional state/city personalization.',
+        sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+        colors: ['Emerald Green', 'Jet Black', 'Off-White'],
+        svgType: 'heritage',
+        flagColors: ['#059669', '#FFFFFF', '#DC2626'],
+        accent: '#059669'
+      },
+      {
+        id: 'cr-her-brazil',
+        title: 'Brazil Seleção & Heritage Jersey Tee',
+        category: 'Latin America Heritage',
+        country: 'Brazil',
+        price: 27.00,
+        badge: '🇧🇷 Brazil Edition',
+        desc: 'Custom name and number heritage tee inspired by Brazilian carnival and football culture.',
+        sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+        colors: ['Canary Yellow', 'Royal Blue', 'White'],
+        svgType: 'heritage',
+        flagColors: ['#16A34A', '#FACC15', '#1D4ED8'],
+        accent: '#16A34A'
+      },
+      {
+        id: 'cr-her-argentina',
+        title: 'Argentina Albiceleste Heritage Tee',
+        category: 'Latin America Heritage',
+        country: 'Argentina',
+        price: 27.00,
+        badge: '🇦🇷 Argentina Edition',
+        desc: 'Celeste and white heritage apparel customizable with custom number, surname, or mate-club crest.',
+        sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+        colors: ['Celeste Sky', 'White', 'Midnight Navy'],
+        svgType: 'heritage',
+        flagColors: ['#38BDF8', '#FFFFFF', '#38BDF8'],
+        accent: '#0284C7'
+      },
+      {
+        id: 'cr-her-chile-bolivia',
+        title: 'Andes Heritage Collection (Chile & Bolivia)',
+        category: 'Latin America Heritage',
+        country: 'Chile',
+        price: 26.00,
+        badge: '🇨🇱 🇧🇴 Andes Edition',
+        desc: 'Customizable Chilean & Bolivian cultural pride apparel and canvas totes with custom city or family text.',
+        sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+        colors: ['Chile Red/Blue', 'Bolivia Tricolor', 'Natural Canvas'],
+        svgType: 'heritage',
+        flagColors: ['#DC2626', '#FACC15', '#059669'],
+        accent: '#DC2626'
+      },
+      {
+        id: 'cr-decor-pillow',
+        title: 'Colombian Heritage Throw Pillow',
+        category: 'Home Decor',
+        country: 'Colombia',
+        price: 29.00,
+        badge: 'Artisan Home',
+        desc: '18"x18" woven linen-blend pillow cover with hidden zipper, featuring vibrant Colombian floral & coffee motifs.',
+        sizes: ['18" x 18" Cover + Insert', '20" x 20" Cover + Insert'],
+        colors: ['Cartagena Floral', 'Coffee Region Gold', 'Modern Minimal'],
+        svgType: 'pillow',
+        accent: '#D97706'
+      },
+      {
+        id: 'cr-decor-towel1',
+        title: 'Colombian Artisan Bathroom Towel',
+        category: 'Home Decor',
+        country: 'Colombia',
+        price: 26.00,
+        badge: 'Signature Item',
+        desc: 'Plush 100% Turkish cotton bath & hand towel with vivid edge-to-edge Colombian artisan border print.',
+        sizes: ['Hand Towel (16"x30")', 'Bath Towel (27"x54")'],
+        colors: ['Tricolor Border', 'Botanical Emerald', 'Terracotta Gold'],
+        svgType: 'towel',
+        accent: '#059669'
+      },
+      {
+        id: 'cr-decor-towel2',
+        title: 'Personalized Monogram Towel',
+        category: 'Home Decor',
+        country: 'All',
+        price: 30.00,
+        badge: 'Wedding & Housewarming',
+        desc: 'Custom embroidered initials or family crest on heavyweight spa-grade cotton towels.',
+        sizes: ['2-Piece Hand Set', 'Bath Sheet Set'],
+        colors: ['Pure White / Gold Thread', 'Ivory / Charcoal Thread', 'Slate / Silver'],
+        svgType: 'towel',
+        accent: '#B45309'
+      },
+      {
+        id: 'cr-decor-holiday',
+        title: 'Holiday Festive Towel Set',
+        category: 'Home Decor',
+        country: 'All',
+        price: 34.00,
+        badge: 'Seasonal Gift Set',
+        desc: 'Set of 2 festive kitchen & guest bath towels customizable with your family greeting.',
+        sizes: ['Set of 2 Towels'],
+        colors: ['Nochebuena Red/Gold', 'Winter Pine', 'Golden Stars'],
+        svgType: 'towel',
+        accent: '#DC2626'
+      },
+      {
+        id: 'cr-decor-napkins',
+        title: 'Embroidered Cloth Napkins (4-Pack)',
+        category: 'Home Decor',
+        country: 'All',
+        price: 25.00,
+        badge: 'Dinner Party Ready',
+        desc: 'Set of 4 hemstitched linen-cotton dinner napkins with custom monogram or event date.',
+        sizes: ['Set of 4 (20"x20")'],
+        colors: ['Alabaster White', 'Warm Oat', 'Sage Green'],
+        svgType: 'pillow',
+        accent: '#059669'
+      },
+      {
+        id: 'cr-decor-canvas',
+        title: 'Colombian Landscape Canvas Art',
+        category: 'Home Decor',
+        country: 'Colombia',
+        price: 45.00,
+        badge: 'Gallery Wrapped',
+        desc: 'Museum-grade gallery-wrapped canvas depicting Valle de Cocora palms or Cartagena streets. Custom quote option.',
+        sizes: ['16" x 20"', '24" x 36"'],
+        colors: ['Cocora Valley', 'Cartagena Balconies', 'Guatapé Colors'],
+        svgType: 'canvas',
+        accent: '#1D4ED8'
+      },
+      {
+        id: 'cr-promo-tumbler',
+        title: 'Insulated Custom Engraved Tumbler',
+        category: 'Promotional & Events',
+        country: 'All',
+        price: 24.00,
+        badge: 'Laser Engraved',
+        desc: '20oz double-wall vacuum stainless steel tumbler. Precision laser-engraved with your company logo or recipient name.',
+        sizes: ['20 oz', '30 oz'],
+        colors: ['Matte Black', 'Gold Amber', 'Cobalt Blue', 'Brushed Steel'],
+        svgType: 'tumbler',
+        accent: '#111827'
+      },
+      {
+        id: 'cr-promo-swag',
+        title: 'Event Giveaway Tote & Swag Bundle',
+        category: 'Promotional & Events',
+        country: 'All',
+        price: 19.00,
+        badge: 'Trade Show Hit',
+        desc: 'Heavy-duty custom printed canvas tote + matching branded lanyard & sticker pack for conferences and launches.',
+        sizes: ['Standard Event Kit'],
+        colors: ['Natural Canvas', 'Jet Black', 'Navy Blue'],
+        svgType: 'tote',
+        accent: '#D97706'
+      },
+      {
+        id: 'cr-cake-gelatin',
+        title: 'Custom Event Cake / 3D Gelatin Art',
+        category: 'Custom Cakes & Sweets',
+        country: 'All',
+        price: 65.00,
+        badge: '🎂 Edible Art Centerpiece',
+        desc: 'Hand-sculpted 3D floral gelatin cake or custom themed celebration cake. Price covers starting deposit; we confirm design & pickup/delivery.',
+        sizes: ['8" Round (Serves 12-15)', '10" Round (Serves 20-25)', 'Two-Tier Event Centerpiece'],
+        colors: ['Tres Leches / Vanilla', 'Maracuyá (Passionfruit)', 'Strawberry Cream', 'Chocolate Dulce de Leche'],
+        svgType: 'cake',
+        accent: '#E11D48'
+      }
+    ];
+
+    // App State
+    let activeCategory = 'All';
+    let activeCountry = 'All';
+    let searchQuery = '';
+    let cart = [];
+    let promoApplied = false;
+    let activeModalProduct = null;
+    let modalSelectedSize = '';
+    let modalSelectedColor = '';
+    let modalQty = 1;
+
+    /**
+     * Generates crisp inline studio SVG artwork for every product card & modal
+     */
+    function getProductSVG(product) {
+      const c = product.accent || '#111827';
+      switch (product.svgType) {
+        case 'hoodie':
+          return `<svg viewBox="0 0 120 120" class="w-28 h-28 drop-shadow-sm">
+            <path d="M35 28 C35 16, 85 16, 85 28 L104 46 L94 60 L84 50 L84 98 L36 98 L36 50 L26 60 L16 46 Z" fill="${c}" rx="6"/>
+            <path d="M46 28 Q60 42 74 28" fill="none" stroke="#F59E0B" stroke-width="3"/>
+            <rect x="46" y="66" width="28" height="18" rx="4" fill="rgba(255,255,255,0.12)"/>
+            <text x="60" y="55" text-anchor="middle" fill="#FBBF24" font-size="7" font-weight="bold" font-family="sans-serif">YOUR LOGO</text>
+          </svg>`;
+        case 'polo':
+          return `<svg viewBox="0 0 120 120" class="w-28 h-28 drop-shadow-sm">
+            <path d="M38 26 L82 26 L102 44 L90 56 L82 48 L82 96 L38 96 L38 48 L30 56 L18 44 Z" fill="${c}"/>
+            <path d="M48 26 L60 40 L72 26" fill="#FFFFFF"/>
+            <circle cx="71" cy="52" r="5" fill="#FBBF24"/>
+          </svg>`;
+        case 'crewneck':
+        case 'tee':
+          return `<svg viewBox="0 0 120 120" class="w-28 h-28 drop-shadow-sm">
+            <path d="M36 26 Q60 36 84 26 L104 44 L92 58 L82 48 L82 96 L38 96 L38 48 L28 58 L16 44 Z" fill="${c}"/>
+            <text x="60" y="62" text-anchor="middle" fill="#FFFFFF" font-size="8" font-weight="bold" font-family="sans-serif">CUSTOM</text>
+            <text x="60" y="72" text-anchor="middle" fill="#FDE68A" font-size="6.5" font-weight="bold" font-family="sans-serif">STUDIO PRINT</text>
+          </svg>`;
+        case 'heritage':
+          const [f1, f2, f3] = product.flagColors || ['#FACC15', '#1D4ED8', '#DC2626'];
+          return `<svg viewBox="0 0 120 120" class="w-28 h-28 drop-shadow-sm">
+            <path d="M36 26 Q60 36 84 26 L104 44 L92 58 L82 48 L82 96 L38 96 L38 48 L28 58 L16 44 Z" fill="#1F2937"/>
+            <rect x="44" y="48" width="32" height="8" fill="${f1}"/>
+            <rect x="44" y="56" width="32" height="6" fill="${f2}"/>
+            <rect x="44" y="62" width="32" height="6" fill="${f3}"/>
+            <text x="60" y="80" text-anchor="middle" fill="#FFFFFF" font-size="7" font-weight="bold" font-family="sans-serif">${product.country.toUpperCase()}</text>
+          </svg>`;
+        case 'cap':
+        case 'beanie':
+          return `<svg viewBox="0 0 120 120" class="w-28 h-28 drop-shadow-sm">
+            <path d="M28 68 C28 38, 92 38, 92 68 Z" fill="${c}"/>
+            <path d="M24 68 Q60 76 102 68 L96 76 Q60 84 24 74 Z" fill="#D97706"/>
+            <rect x="47" y="50" width="26" height="12" rx="3" fill="#FFFFFF"/>
+            <text x="60" y="58" text-anchor="middle" fill="#111827" font-size="6.5" font-weight="bold" font-family="sans-serif">3D LOGO</text>
+          </svg>`;
+        case 'pillow':
+          return `<svg viewBox="0 0 120 120" class="w-28 h-28 drop-shadow-sm">
+            <rect x="24" y="24" width="72" height="72" rx="14" fill="#FEF3C7" stroke="${c}" stroke-width="4"/>
+            <circle cx="60" cy="60" r="18" fill="${c}" opacity="0.2"/>
+            <path d="M44 60 L60 44 L76 60 L60 76 Z" fill="${c}"/>
+          </svg>`;
+        case 'towel':
+          return `<svg viewBox="0 0 120 120" class="w-28 h-28 drop-shadow-sm">
+            <rect x="34" y="18" width="52" height="84" rx="6" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+            <rect x="34" y="76" width="52" height="8" fill="#FACC15"/>
+            <rect x="34" y="84" width="52" height="5" fill="#1D4ED8"/>
+            <rect x="34" y="89" width="52" height="5" fill="#DC2626"/>
+            <text x="60" y="52" text-anchor="middle" fill="${c}" font-size="8" font-weight="bold" font-family="sans-serif">ARTISAN</text>
+          </svg>`;
+        case 'canvas':
+          return `<svg viewBox="0 0 120 120" class="w-28 h-28 drop-shadow-sm">
+            <rect x="24" y="22" width="72" height="76" rx="4" fill="#DBEAFE" stroke="#111827" stroke-width="4"/>
+            <circle cx="76" cy="42" r="8" fill="#F59E0B"/>
+            <path d="M26 84 L52 54 L72 76 L84 64 L94 84 Z" fill="#059669"/>
+          </svg>`;
+        case 'tumbler':
+          return `<svg viewBox="0 0 120 120" class="w-28 h-28 drop-shadow-sm">
+            <path d="M42 26 L78 26 L74 96 L46 96 Z" fill="${c}"/>
+            <rect x="40" y="20" width="40" height="6" rx="2" fill="#9CA3AF"/>
+            <text x="60" y="62" text-anchor="middle" fill="#FBBF24" font-size="7" font-weight="bold" font-family="sans-serif">LASER</text>
+            <text x="60" y="71" text-anchor="middle" fill="#FFFFFF" font-size="6" font-family="sans-serif">ENGRAVED</text>
+          </svg>`;
+        case 'tote':
+          return `<svg viewBox="0 0 120 120" class="w-28 h-28 drop-shadow-sm">
+            <path d="M46 38 C46 20, 74 20, 74 38" fill="none" stroke="#92400E" stroke-width="4"/>
+            <rect x="32" y="38" width="56" height="60" rx="6" fill="#FDE68A" stroke="#D97706" stroke-width="2"/>
+            <text x="60" y="70" text-anchor="middle" fill="#111827" font-size="7.5" font-weight="bold" font-family="sans-serif">EVENT SWAG</text>
+          </svg>`;
+        case 'cake':
+          return `<svg viewBox="0 0 120 120" class="w-28 h-28 drop-shadow-sm">
+            <ellipse cx="60" cy="88" rx="38" ry="10" fill="#E5E7EB"/>
+            <rect x="30" y="54" width="60" height="32" rx="8" fill="#FFE4E6" stroke="#FB7185" stroke-width="2"/>
+            <path d="M30 62 Q45 70 60 62 Q75 70 90 62" fill="none" stroke="#E11D48" stroke-width="3"/>
+            <circle cx="60" cy="46" r="9" fill="#F43F5E"/>
+            <path d="M60 30 L60 37" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+          </svg>`;
+      }
+    }
+
+    /**
+     * Render filtered products into the grid with zero page reloads
+     */
+    function renderProducts() {
+      const grid = document.getElementById('product-grid');
+      const emptyState = document.getElementById('empty-state');
+
+      const filtered = PRODUCTS.filter(p => {
+        const matchesCat = activeCategory === 'All' || p.category === activeCategory;
+        const matchesCountry = activeCountry === 'All' || p.country === activeCountry || (activeCountry === 'Bolivia' && p.id === 'cr-her-chile-bolivia');
+        const q = searchQuery.trim().toLowerCase();
+        const matchesSearch = !q ||
+          p.title.toLowerCase().includes(q) ||
+          p.category.toLowerCase().includes(q) ||
+          p.desc.toLowerCase().includes(q) ||
+          p.country.toLowerCase().includes(q);
+        return matchesCat && matchesCountry && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      grid.innerHTML = filtered.map(prod => `
+        <article class="bg-white rounded-3xl border border-gray-200/90 shadow-xs hover:shadow-xl hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between overflow-hidden group">
+          <div>
+            <!-- Visual Header -->
+            <div onclick="openCustomizeModal('${prod.id}')" class="relative h-48 bg-gradient-to-b from-gray-50 to-gray-100/70 flex items-center justify-center p-4 cursor-pointer overflow-hidden">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/95 border border-gray-200/80 text-[11px] font-bold text-gray-800 shadow-2xs">
+                ${prod.badge}
+              </span>
+              <span class="absolute bottom-2.5 right-3 text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md">
+                10+ save 15%
+              </span>
+              <div class="group-hover:scale-105 transition-transform duration-300">
+                ${getProductSVG(prod)}
+              </div>
+            </div>
+
+            <!-- Card Body -->
+            <div class="p-5 pb-3">
+              <div class="flex items-center justify-between gap-2 text-xs text-gray-500 font-medium">
+                <span>${prod.category}</span>
+                <span class="font-display font-extrabold text-lg text-gray-900">$${prod.price.toFixed(2)}</span>
+              </div>
+              <h3 onclick="openCustomizeModal('${prod.id}')" class="font-display font-bold text-base text-gray-900 mt-1 cursor-pointer hover:text-amber-600 transition">
+                ${prod.title}
+              </h3>
+              <p class="text-xs text-gray-500 mt-1.5 line-clamp-2 leading-relaxed">
+                ${prod.desc}
+              </p>
+
+              <!-- Inline Quick-Select Variant Pill -->
+              <div class="mt-3 pt-3 border-t border-gray-100 flex items-center justify-between gap-2">
+                <select id="quick-size-${prod.id}" aria-label="Select option for ${prod.title}" class="w-full text-xs font-semibold bg-gray-100 text-gray-800 rounded-xl px-2.5 py-2 outline-none focus:ring-2 focus:ring-amber-400">
+                  ${prod.sizes.map(s => `<option value="${s}">${s}</option>`).join('')}
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dual Action Buttons -->
+          <div class="px-5 pb-5 pt-1 flex items-center gap-2">
+            <button
+              onclick="quickAddToCart('${prod.id}')"
+              class="flex-1 py-2.5 px-3 rounded-xl bg-[#111827] hover:bg-gray-800 text-white text-xs font-bold transition active:scale-95"
+            >
+              + Quick Add
+            </button>
+            <button
+              onclick="openCustomizeModal('${prod.id}')"
+              class="py-2.5 px-3 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-900 text-xs font-bold transition active:scale-95"
+              title="Add custom text, color, or multiple units"
+            >
+              Personalize
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    /**
+     * Category & Heritage Country Filtering
+     */
+    function selectCategory(cat) {
+      activeCategory = cat;
+      document.querySelectorAll('.cat-pill').forEach(btn => {
+        if (btn.dataset.cat === cat) {
+          btn.className = 'cat-pill active shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition bg-[#111827] text-white';
+        } else {
+          btn.className = 'cat-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition bg-gray-100 text-gray-700 hover:bg-gray-200';
+        }
+      });
+
+      const heading = document.getElementById('catalog-heading');
+      heading.textContent = cat === 'All' ? 'All Ready-to-Customize Products' : `${cat} Collection`;
+      renderProducts();
+    }
+
+    function toggleCountryFilter(country) {
+      activeCountry = country;
+      document.querySelectorAll('.country-chip').forEach(chip => {
+        if (chip.dataset.country === country) {
+          chip.className = 'country-chip px-2.5 py-1 rounded-lg text-xs font-semibold bg-gray-900 text-white';
+        } else {
+          chip.className = 'country-chip px-2.5 py-1 rounded-lg text-xs font-semibold bg-white border border-gray-200 hover:border-amber-400';
+        }
+      });
+      renderProducts();
+    }
+
+    function handleSearch(val) {
+      searchQuery = val;
+      const dSearch = document.getElementById('desktop-search');
+      const mSearch = document.getElementById('mobile-search');
+      if (dSearch && dSearch.value !== val) dSearch.value = val;
+      if (mSearch && mSearch.value !== val) mSearch.value = val;
+      renderProducts();
+    }
+
+    function resetShopFilters() {
+      activeCategory = 'All';
+      activeCountry = 'All';
+      handleSearch('');
+      selectCategory('All');
+      toggleCountryFilter('All');
+    }
+
+    function scrollToShop() {
+      document.getElementById('shop-catalog').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    /**
+     * Quick-Customize Modal Logic
+     */
+    function openCustomizeModal(productId) {
+      const prod = PRODUCTS.find(p => p.id === productId);
+      if (!prod) return;
+      activeModalProduct = prod;
+      modalSelectedSize = prod.sizes[0];
+      modalSelectedColor = prod.colors[0];
+      modalQty = 1;
+
+      document.getElementById('modal-prod-category').textContent = prod.category;
+      document.getElementById('modal-prod-title').textContent = prod.title;
+      document.getElementById('modal-prod-price').textContent = prod.price.toFixed(2);
+      document.getElementById('modal-prod-desc').textContent = prod.desc;
+      document.getElementById('modal-prod-visual').innerHTML = getProductSVG(prod);
+      document.getElementById('modal-custom-note').value = '';
+      document.getElementById('modal-qty-val').textContent = '1';
+
+      renderModalPills();
+      document.getElementById('customize-modal').classList.remove('hidden');
+    }
+
+    function renderModalPills() {
+      const sizeContainer = document.getElementById('modal-size-pills');
+      sizeContainer.innerHTML = activeModalProduct.sizes.map(s => `
+        <button type="button" onclick="selectModalSize('${s}')" class="px-3 py-1.5 rounded-xl text-xs font-bold border transition ${modalSelectedSize === s ? 'bg-gray-900 text-white border-gray-900' : 'bg-gray-50 text-gray-700 border-gray-200 hover:border-gray-400'}">
+          ${s}
+        </button>
+      `).join('');
+
+      const colorContainer = document.getElementById('modal-color-pills');
+      colorContainer.innerHTML = activeModalProduct.colors.map(c => `
+        <button type="button" onclick="selectModalColor('${c}')" class="px-3 py-1.5 rounded-xl text-xs font-bold border transition ${modalSelectedColor === c ? 'bg-amber-400 text-gray-950 border-amber-500' : 'bg-gray-50 text-gray-700 border-gray-200 hover:border-gray-400'}">
+          ${c}
+        </button>
+      `).join('');
+    }
+
+    function selectModalSize(s) {
+      modalSelectedSize = s;
+      renderModalPills();
+    }
+
+    function selectModalColor(c) {
+      modalSelectedColor = c;
+      renderModalPills();
+    }
+
+    function adjustModalQty(delta) {
+      modalQty = Math.max(1, modalQty + delta);
+      document.getElementById('modal-qty-val').textContent = modalQty;
+    }
+
+    function closeCustomizeModal() {
+      document.getElementById('customize-modal').classList.add('hidden');
+    }
+
+    function confirmModalAddToCart() {
+      if (!activeModalProduct) return;
+      const note = document.getElementById('modal-custom-note').value.trim();
+      addItemToCart(activeModalProduct, modalSelectedSize, modalSelectedColor, note, modalQty);
+      closeCustomizeModal();
+    }
+
+    /**
+     * Cart Engine with Automatic Bulk Tier Pricing (10+ = 15% off, 25+ = 25% off)
+     */
+    function quickAddToCart(productId) {
+      const prod = PRODUCTS.find(p => p.id === productId);
+      if (!prod) return;
+      const quickSelect = document.getElementById(`quick-size-${productId}`);
+      const chosenSize = quickSelect ? quickSelect.value : prod.sizes[0];
+      addItemToCart(prod, chosenSize, prod.colors[0], '', 1);
+    }
+
+    function addItemToCart(product, size, color, customNote, qty) {
+      const key = `${product.id}|${size}|${color}|${customNote}`;
+      const existing = cart.find(item => item.key === key);
+      if (existing) {
+        existing.qty += qty;
+      } else {
+        cart.push({
+          key,
+          id: product.id,
+          title: product.title,
+          price: product.price,
+          size,
+          color,
+          customNote,
+          qty
+        });
+      }
+      updateCartUI();
+      showToast(`Added ${qty}x ${product.title} to your studio cart!`);
+    }
+
+    function updateCartItemQty(index, delta) {
+      if (!cart[index]) return;
+      cart[index].qty += delta;
+      if (cart[index].qty <= 0) {
+        cart.splice(index, 1);
+      }
+      updateCartUI();
+    }
+
+    function removeCartItem(index) {
+      cart.splice(index, 1);
+      updateCartUI();
+    }
+
+    function applyPromoCode() {
+      const input = document.getElementById('promo-input').value.trim().toUpperCase();
+      const feedback = document.getElementById('promo-feedback');
+      feedback.classList.remove('hidden');
+      if (input === 'WELCOME10') {
+        promoApplied = true;
+        feedback.textContent = '✓ Promo WELCOME10 applied (10% off)!';
+        feedback.className = 'text-xs font-semibold text-emerald-700';
+      } else {
+        promoApplied = false;
+        feedback.textContent = 'Try code WELCOME10 for 10% off your order.';
+        feedback.className = 'text-xs font-semibold text-amber-700';
+      }
+      updateCartUI();
+    }
+
+    function calculateCartTotals() {
+      const totalUnits = cart.reduce((sum, item) => sum + item.qty, 0);
+      const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+
+      // Automatic Bulk Tier Discount
+      let bulkRate = 0;
+      if (totalUnits >= 25) bulkRate = 0.25;
+      else if (totalUnits >= 10) bulkRate = 0.15;
+
+      const bulkDiscount = subtotal * bulkRate;
+      const afterBulk = subtotal - bulkDiscount;
+      const promoDiscount = promoApplied ? afterBulk * 0.10 : 0;
+      const netMerch = afterBulk - promoDiscount;
+      const shipping = netMerch === 0 ? 0 : (netMerch >= 100 ? 0 : 8.95);
+      const total = netMerch + shipping;
+
+      return { totalUnits, subtotal, bulkRate, bulkDiscount, promoDiscount, netMerch, shipping, total };
+    }
+
+    function updateCartUI() {
+      const totals = calculateCartTotals();
+      document.getElementById('header-cart-count').textContent = totals.totalUnits;
+      document.getElementById('drawer-item-badge').textContent = totals.totalUnits;
+
+      // Free Shipping & Bulk Progress Bar
+      const progBar = document.getElementById('shipping-progress-bar');
+      const progText = document.getElementById('shipping-progress-text');
+      const bulkStatus = document.getElementById('bulk-tier-status');
+
+      if (totals.netMerch >= 100) {
+        progBar.style.width = '100%';
+        progText.textContent = '🎉 You unlocked FREE Nationwide Shipping!';
+      } else {
+        const pct = Math.min(100, (totals.netMerch / 100) * 100);
+        progBar.style.width = `${pct}%`;
+        progText.textContent = `Add $${(100 - totals.netMerch).toFixed(2)} more for FREE Shipping`;
+      }
+
+      if (totals.bulkRate === 0.25) {
+        bulkStatus.textContent = '25% Bulk Tier Active!';
+      } else if (totals.bulkRate === 0.15) {
+        bulkStatus.textContent = '15% Bulk Tier Active!';
+      } else if (totals.totalUnits > 0) {
+        bulkStatus.textContent = `${10 - totals.totalUnits} more for 15% off`;
+      } else {
+        bulkStatus.textContent = '';
+      }
+
+      // Render Cart Items
+      const container = document.getElementById('cart-items-container');
+      const checkoutBtn = document.getElementById('proceed-checkout-btn');
+
+      if (cart.length === 0) {
+        checkoutBtn.disabled = true;
+        container.innerHTML = `
+          <div class="text-center py-12 space-y-3">
+            <div class="w-12 h-12 rounded-2xl bg-gray-100 text-gray-400 flex items-center justify-center mx-auto text-xl">🛍️</div>
+            <p class="font-bold text-gray-900">Your studio cart is empty</p>
+            <p class="text-xs text-gray-500 max-w-xs mx-auto">Add custom hoodies, Colombian heritage towels, tumblers, or event cakes to get started.</p>
+            <button onclick="toggleCartDrawer(false); scrollToShop();" class="px-5 py-2.5 rounded-xl bg-amber-400 text-gray-950 font-bold text-xs">
+              Explore Products
+            </button>
+          </div>
+        `;
+      } else {
+        checkoutBtn.disabled = false;
+        container.innerHTML = cart.map((item, idx) => `
+          <div class="p-3.5 rounded-2xl bg-gray-50 border border-gray-200/80 flex justify-between gap-3">
+            <div class="space-y-1">
+              <p class="font-display font-bold text-sm text-gray-900">${item.title}</p>
+              <p class="text-xs text-gray-500">${item.size} • ${item.color}</p>
+              ${item.customNote ? `<p class="text-[11px] bg-amber-100/80 text-amber-950 px-2 py-0.5 rounded inline-block font-medium">Note: "${item.customNote}"</p>` : ''}
+              <div class="flex items-center gap-2 pt-1.5">
+                <button onclick="updateCartItemQty(${idx}, -1)" class="w-6 h-6 rounded-lg bg-white border border-gray-200 text-xs font-bold hover:bg-gray-100">-</button>
+                <span class="text-xs font-bold w-5 text-center">${item.qty}</span>
+                <button onclick="updateCartItemQty(${idx}, 1)" class="w-6 h-6 rounded-lg bg-white border border-gray-200 text-xs font-bold hover:bg-gray-100">+</button>
+                <button onclick="removeCartItem(${idx})" class="text-[11px] text-red-600 hover:underline ml-2">Remove</button>
+              </div>
+            </div>
+            <div class="text-right flex flex-col justify-between">
+              <span class="font-display font-bold text-sm text-gray-900">$${(item.price * item.qty).toFixed(2)}</span>
+              <span class="text-[11px] text-gray-400">$${item.price.toFixed(2)} ea</span>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      // Totals Summary
+      document.getElementById('cart-subtotal').textContent = totals.subtotal.toFixed(2);
+      const bulkRow = document.getElementById('bulk-discount-row');
+      if (totals.bulkDiscount > 0) {
+        bulkRow.classList.remove('hidden');
+        bulkRow.classList.add('flex');
+        document.getElementById('bulk-discount-label').textContent = `Bulk Discount (${Math.round(totals.bulkRate * 100)}% OFF)`;
+        document.getElementById('cart-bulk-discount').textContent = totals.bulkDiscount.toFixed(2);
+      } else {
+        bulkRow.classList.add('hidden');
+        bulkRow.classList.remove('flex');
+      }
+
+      const promoRow = document.getElementById('promo-discount-row');
+      if (totals.promoDiscount > 0) {
+        promoRow.classList.remove('hidden');
+        promoRow.classList.add('flex');
+        document.getElementById('cart-promo-discount').textContent = totals.promoDiscount.toFixed(2);
+      } else {
+        promoRow.classList.add('hidden');
+        promoRow.classList.remove('flex');
+      }
+
+      document.getElementById('cart-shipping').textContent = totals.shipping === 0 && totals.netMerch > 0 ? 'FREE' : `$${totals.shipping.toFixed(2)}`;
+      document.getElementById('cart-total').textContent = totals.total.toFixed(2);
+    }
+
+    function toggleCartDrawer(open) {
+      const drawer = document.getElementById('cart-drawer');
+      if (open) {
+        setCheckoutStep(1);
+        drawer.classList.remove('hidden');
+      } else {
+        drawer.classList.add('hidden');
+      }
+    }
+
+    function setCheckoutStep(step) {
+      document.getElementById('cart-step-1').classList.toggle('hidden', step !== 1);
+      document.getElementById('cart-step-2').classList.toggle('hidden', step !== 2);
+      document.getElementById('cart-step-3').classList.toggle('hidden', step !== 3);
+      document.getElementById('cart-footer').classList.toggle('hidden', step !== 1);
+
+      const titles = {
+        1: 'Your Studio Cart',
+        2: 'Express Checkout',
+        3: 'Order Receipt'
+      };
+      document.getElementById('cart-drawer-title').textContent = titles[step];
+    }
+
+    function completeOrderCheckout(e) {
+      e.preventDefault();
+      const totals = calculateCartTotals();
+      const name = document.getElementById('chk-name').value;
+      const email = document.getElementById('chk-email').value;
+      const phone = document.getElementById('chk-phone').value;
+      const delivery = document.getElementById('chk-delivery').value;
+      const address = document.getElementById('chk-address').value;
+      const orderNum = 'CR-' + Math.floor(100000 + Math.random() * 900000);
+
+      const itemsText = cart.map(i =>
+        `• ${i.qty}x ${i.title} (${i.size}, ${i.color})${i.customNote ? ` [Note: ${i.customNote}]` : ''} - $${(i.price * i.qty).toFixed(2)}`
+      ).join('\n');
+
+      const receipt = `COLOMBIA REPUBLIC CUSTOM PRINT
+Order ID: ${orderNum}
+Customer: ${name}
+Contact:  ${email} | ${phone}
+Method:   ${delivery}
+Details:  ${address}
+----------------------------------------
+ITEMS ORDERED:
+${itemsText}
+----------------------------------------
+Subtotal:       $${totals.subtotal.toFixed(2)}
+Bulk Savings:  -$${totals.bulkDiscount.toFixed(2)}
+Promo Savings: -$${totals.promoDiscount.toFixed(2)}
+Shipping:       ${totals.shipping === 0 ? 'FREE' : '$' + totals.shipping.toFixed(2)}
+TOTAL CHARGED:  $${totals.total.toFixed(2)}`;
+
+      document.getElementById('order-receipt-box').textContent = receipt;
+      setCheckoutStep(3);
+      showToast('Order placed! Digital mockup queue started.');
+    }
+
+    function copyOrderReceipt() {
+      const text = document.getElementById('order-receipt-box').textContent;
+      const tempArea = document.createElement('textarea');
+      tempArea.value = text;
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempArea);
+      showToast('Order receipt copied to clipboard!');
+    }
+
+    function resetAfterOrder() {
+      cart = [];
+      promoApplied = false;
+      updateCartUI();
+      toggleCartDrawer(false);
+    }
+
+    /**
+     * Inline & Modal 60-Second Bulk Quote Calculators
+     */
+    function getTierDiscount(qty) {
+      if (qty >= 500) return { rate: 0.40, label: '40% Enterprise Tier' };
+      if (qty >= 100) return { rate: 0.32, label: '32% Pro Volume Tier' };
+      if (qty >= 25) return { rate: 0.25, label: '25% Bulk Tier' };
+      if (qty >= 10) return { rate: 0.15, label: '15% Team Tier' };
+      return { rate: 0, label: 'Standard Single-Unit Rate' };
+    }
+
+    function updateInlineQuote() {
+      const serviceSel = document.getElementById('inline-quote-service');
+      const methodSel = document.getElementById('inline-quote-method');
+      const qty = parseInt(document.getElementById('inline-quote-qty').value, 10) || 1;
+
+      const base = parseFloat(serviceSel.options[serviceSel.selectedIndex].dataset.base);
+      const mult = parseFloat(methodSel.options[methodSel.selectedIndex].dataset.mult);
+      const tier = getTierDiscount(qty);
+
+      const unitPrice = base * mult * (1 - tier.rate);
+      const total = unitPrice * qty;
+
+      document.getElementById('inline-qty-display').textContent = qty;
+      document.getElementById('inline-tier-badge').textContent = `(${tier.label})`;
+      document.getElementById('inline-unit-price').textContent = unitPrice.toFixed(2);
+      document.getElementById('inline-total-price').textContent = total.toFixed(2);
+    }
+
+    function transferInlineQuoteToModal() {
+      const qty = document.getElementById('inline-quote-qty').value;
+      const serviceText = document.getElementById('inline-quote-service').options[document.getElementById('inline-quote-service').selectedIndex].text.split(' (')[0];
+      openQuoteModal(serviceText, qty);
+    }
+
+    function openQuoteModal(defaultService = 'Branded Apparel', defaultQty = 30) {
+      document.getElementById('quote-modal-form').classList.remove('hidden');
+      document.getElementById('quote-modal-success').classList.add('hidden');
+      document.getElementById('modal-quote-qty').value = defaultQty;
+      recalcModalQuote();
+      document.getElementById('quote-modal').classList.remove('hidden');
+    }
+
+    function closeQuoteModal() {
+      document.getElementById('quote-modal').classList.add('hidden');
+    }
+
+    function recalcModalQuote() {
+      const sel = document.getElementById('modal-quote-service');
+      const base = parseFloat(sel.options[sel.selectedIndex].dataset.base);
+      const qty = Math.max(1, parseInt(document.getElementById('modal-quote-qty').value, 10) || 1);
+      const tier = getTierDiscount(qty);
+
+      const unit = base * (1 - tier.rate);
+      const total = unit * qty;
+
+      document.getElementById('modal-quote-tier-text').textContent = tier.label;
+      document.getElementById('modal-quote-unit').textContent = unit.toFixed(2);
+      document.getElementById('modal-quote-total').textContent = total.toFixed(2);
+    }
+
+    function submitBulkQuote(e) {
+      e.preventDefault();
+      document.getElementById('quote-modal-form').classList.add('hidden');
+      document.getElementById('quote-modal-success').classList.remove('hidden');
+      showToast('Quote locked in! Proof specialist notified.');
+    }
+
+    /**
+     * Workshop Booking Modal & Mobile Menu & Newsletter
+     */
+    function openBookingModal(trackTitle) {
+      document.getElementById('booking-track-label').textContent = trackTitle;
+      document.getElementById('booking-form').classList.remove('hidden');
+      document.getElementById('booking-success').classList.add('hidden');
+      document.getElementById('booking-modal').classList.remove('hidden');
+    }
+
+    function closeBookingModal() {
+      document.getElementById('booking-modal').classList.add('hidden');
+    }
+
+    function submitWorkshopBooking(e) {
+      e.preventDefault();
+      document.getElementById('booking-form').classList.add('hidden');
+      document.getElementById('booking-success').classList.remove('hidden');
+      showToast('Workshop seat reserved!');
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobile-drawer').classList.toggle('hidden');
+    }
+
+    function handleNewsletterSubmit(e) {
+      e.preventDefault();
+      document.getElementById('newsletter-msg').classList.remove('hidden');
+      e.target.reset();
+      showToast('Subscribed! Code WELCOME10 unlocked.');
+    }
+
+    function showToast(message) {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = 'bg-[#111827] text-white text-xs sm:text-sm font-semibold px-4 py-3 rounded-2xl shadow-xl border border-gray-800 flex items-center gap-2 animate-modal';
+      toast.innerHTML = `<span class="text-amber-400">✓</span><span>${message}</span>`;
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.remove();
+      }, 3000);
+    }
+
+    // Initialize Storefront on Load
+    window.addEventListener('DOMContentLoaded', () => {
+      renderProducts();
+      updateInlineQuote();
+      updateCartUI();
+    });
+  </script>
+</body>
+</html>
