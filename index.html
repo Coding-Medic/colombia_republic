@@ -173,6 +173,9 @@
         <button onclick="selectCategory('All')" data-cat="All" class="cat-pill active shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition bg-[#111827] text-white">
           All Creations
         </button>
+        <button onclick="selectCategory('Laser Engraving')" data-cat="Laser Engraving" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition bg-amber-50 text-amber-900 border border-amber-200 hover:bg-amber-100">
+          ⚡ Laser Engraving (xTool X1)
+        </button>
         <button onclick="selectCategory('Branded Apparel')" data-cat="Branded Apparel" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition bg-gray-100 text-gray-700 hover:bg-gray-200">
           Branded Apparel
         </button>
@@ -188,6 +191,9 @@
         <button onclick="selectCategory('Custom Cakes & Sweets')" data-cat="Custom Cakes & Sweets" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition bg-gray-100 text-gray-700 hover:bg-gray-200">
           🎂 Cakes & 3D Gelatin
         </button>
+        <a href="#laser-studio-section" class="shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition bg-gray-900 text-amber-300 hover:bg-gray-800">
+          xTool X1 Capabilities ↓
+        </a>
         <a href="#workshops-section" class="shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition bg-emerald-50 text-emerald-800 border border-emerald-200 hover:bg-emerald-100">
           Workshops & Classes
         </a>
@@ -214,6 +220,9 @@
           <button onclick="selectCategory('All'); toggleMobileMenu();" class="w-full text-left px-3 py-2.5 rounded-xl font-semibold text-gray-800 hover:bg-amber-50 flex justify-between items-center">
             <span>All Ready-to-Customize</span><span>→</span>
           </button>
+          <button onclick="selectCategory('Laser Engraving'); toggleMobileMenu(); scrollToShop();" class="w-full text-left px-3 py-2.5 rounded-xl font-bold text-amber-900 bg-amber-50/80 hover:bg-amber-100 flex justify-between items-center">
+            <span>⚡ Laser Engraving (xTool X1)</span><span>→</span>
+          </button>
           <button onclick="selectCategory('Branded Apparel'); toggleMobileMenu();" class="w-full text-left px-3 py-2.5 rounded-xl font-medium text-gray-700 hover:bg-amber-50">
             Branded Apparel & Family Sets
           </button>
@@ -233,7 +242,10 @@
 
         <div class="mt-6 pt-5 border-t border-gray-100 space-y-2.5">
           <p class="text-xs font-bold uppercase tracking-wider text-gray-400 px-2">Services & Studio</p>
-          <button onclick="toggleMobileMenu(); openQuoteModal('Branded Apparel');" class="w-full py-3 px-4 rounded-xl bg-amber-500 text-gray-950 font-bold text-sm shadow-xs text-center">
+          <a href="#laser-studio-section" onclick="toggleMobileMenu()" class="block w-full py-3 px-4 rounded-xl bg-gray-900 text-amber-300 font-bold text-sm text-center">
+            Explore xTool X1 Laser Studio
+          </a>
+          <button onclick="toggleMobileMenu(); openQuoteModal('Laser Engraved Goods');" class="w-full py-3 px-4 rounded-xl bg-amber-500 text-gray-950 font-bold text-sm shadow-xs text-center">
             Get a 60-Second Bulk Quote
           </button>
           <a href="#workshops-section" onclick="toggleMobileMenu()" class="block w-full py-3 px-4 rounded-xl bg-gray-100 text-gray-900 font-semibold text-sm text-center">
@@ -257,32 +269,33 @@
         <!-- Left Copy & Dual CTAs -->
         <div class="lg:col-span-7 space-y-6">
           <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-amber-50 border border-amber-200/80 text-amber-900 text-xs sm:text-sm font-semibold">
-            <span class="px-1.5 py-0.5 rounded bg-amber-500 text-white text-[10px] font-bold uppercase">New</span>
-            <span>No Minimums on Single Pieces • Up to 25% Off Bulk Orders</span>
+            <span class="px-1.5 py-0.5 rounded bg-amber-500 text-white text-[10px] font-bold uppercase">New Studio</span>
+            <span>xTool X1 Precision Laser Engraving • No Minimums • 25% Bulk Off</span>
           </div>
 
           <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[54px] tracking-tight text-[#111827] leading-[1.12]">
-            Custom Apparel, Merch & Event Creations—<span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-600 via-amber-500 to-blue-700">Built to Stand Out.</span>
+            Custom Apparel, Laser Engraving & Event Creations—<span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-600 via-amber-500 to-blue-700">Built to Stand Out.</span>
           </h1>
 
           <p class="text-base sm:text-lg text-gray-600 max-w-2xl leading-relaxed">
-            From embroidered corporate polos and trade show tumblers to vibrant Latin American heritage home decor, family birthday shirts, and bespoke 3D gelatin cakes—customize online in seconds or price your bulk order instantly.
+            From xTool X1 precision laser-engraved wood boards, acrylic LED plaques, slate coasters, and powder-coated tumblers to embroidered corporate polos, Latin American heritage decor, and bespoke 3D gelatin cakes—customize online in seconds.
           </p>
 
-          <!-- Dual High-Throughput CTAs -->
-          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
-            <a href="#shop-catalog" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-[#111827] text-white font-bold text-base hover:bg-gray-800 active:scale-[0.99] transition shadow-lg shadow-gray-900/15">
-              <span>Shop Ready-to-Customize</span>
+          <!-- High-Throughput CTAs -->
+          <div class="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3.5 pt-1">
+            <a href="#shop-catalog" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-[#111827] text-white font-bold text-base hover:bg-gray-800 active:scale-[0.99] transition shadow-lg shadow-gray-900/15">
+              <span>Shop All Custom Goods</span>
               <svg class="w-5 h-5 text-amber-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
               </svg>
             </a>
 
-            <button onclick="openQuoteModal('Branded Apparel')" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-amber-400 text-gray-950 font-bold text-base hover:bg-amber-300 active:scale-[0.99] transition shadow-md shadow-amber-500/20">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-              </svg>
-              <span>Get a 60-Second Quote</span>
+            <a href="#laser-studio-section" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-amber-400 text-gray-950 font-bold text-base hover:bg-amber-300 active:scale-[0.99] transition shadow-md shadow-amber-500/20">
+              <span>⚡ xTool X1 Laser Studio</span>
+            </a>
+
+            <button onclick="openQuoteModal('Laser Engraved Goods')" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-gray-100 text-gray-900 font-bold text-base hover:bg-gray-200 active:scale-[0.99] transition">
+              <span>60-Sec Bulk Quote</span>
             </button>
           </div>
 
@@ -316,31 +329,31 @@
             </div>
 
             <div class="grid grid-cols-2 gap-3">
-              <!-- Pathway 1: Corporate & Events -->
-              <button onclick="selectCategory('Branded Apparel'); scrollToShop();" class="text-left p-4 rounded-2xl bg-white border border-gray-200/80 hover:border-amber-400 hover:shadow-md transition group">
+              <!-- Pathway 1: Laser Engraving -->
+              <button onclick="selectCategory('Laser Engraving'); scrollToShop();" class="text-left p-4 rounded-2xl bg-white border-2 border-amber-300 hover:border-amber-500 hover:shadow-md transition group">
                 <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-3 group-hover:scale-110 transition">
+                  <span class="text-lg">⚡</span>
+                </div>
+                <p class="font-display font-bold text-sm text-gray-900">Laser Engraving</p>
+                <p class="text-xs text-gray-500 mt-0.5">xTool X1 Wood, Acrylic, Slate</p>
+              </button>
+
+              <!-- Pathway 2: Corporate & Events -->
+              <button onclick="selectCategory('Branded Apparel'); scrollToShop();" class="text-left p-4 rounded-2xl bg-white border border-gray-200/80 hover:border-amber-400 hover:shadow-md transition group">
+                <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center mb-3 group-hover:scale-110 transition">
                   <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
                 </div>
                 <p class="font-display font-bold text-sm text-gray-900">Corporate & Teams</p>
                 <p class="text-xs text-gray-500 mt-0.5">Polos, hoodies & swag</p>
               </button>
 
-              <!-- Pathway 2: Latin America Heritage -->
+              <!-- Pathway 3: Latin America Heritage -->
               <button onclick="selectCategory('Latin America Heritage'); scrollToShop();" class="text-left p-4 rounded-2xl bg-white border border-gray-200/80 hover:border-blue-500 hover:shadow-md transition group">
-                <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center mb-3 group-hover:scale-110 transition">
+                <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-3 group-hover:scale-110 transition">
                   <span class="text-lg">🇨🇴</span>
                 </div>
                 <p class="font-display font-bold text-sm text-gray-900">Latin Heritage</p>
                 <p class="text-xs text-gray-500 mt-0.5">6 countries pride gear</p>
-              </button>
-
-              <!-- Pathway 3: Home & Artisan Towels -->
-              <button onclick="selectCategory('Home Decor'); scrollToShop();" class="text-left p-4 rounded-2xl bg-white border border-gray-200/80 hover:border-emerald-500 hover:shadow-md transition group">
-                <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-3 group-hover:scale-110 transition">
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
-                </div>
-                <p class="font-display font-bold text-sm text-gray-900">Artisan Home</p>
-                <p class="text-xs text-gray-500 mt-0.5">Towels, pillows & canvas</p>
               </button>
 
               <!-- Pathway 4: Cakes & Gelatin Art -->
@@ -414,6 +427,98 @@
     </div>
   </main>
 
+  <!-- ==================== DEDICATED xTOOL X1 LASER ENGRAVING STUDIO SECTION ==================== -->
+  <section id="laser-studio-section" class="bg-white border-y border-gray-200/90 py-14 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      
+      <!-- Header & Hardware Spec Badges -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div class="max-w-2xl space-y-3">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-extrabold uppercase tracking-wider">
+            <span>⚡ Studio Equipment Spotlight</span>
+            <span>•</span>
+            <span>xTool X1 Laser System</span>
+          </div>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-gray-900 leading-tight">
+            Precision CO2 & Galvo Laser Engraving Studio
+          </h2>
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+            Our in-house <strong>xTool X1</strong> combines a high-output <strong>stock 55W CO2 laser</strong> (with 20W Diode Galvo support), <strong>Hybrid Motion speeds up to 6,000 mm/s</strong>, and <strong>Triple-Camera ACS Smart Positioning</strong>—delivering razor-sharp, permanent engraving and flame-polished cuts across organic, acrylic, stone, glass, and coated drinkware materials.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-2.5 shrink-0">
+          <button onclick="selectCategory('Laser Engraving'); scrollToShop();" class="px-5 py-3 rounded-xl bg-[#111827] hover:bg-gray-800 text-white font-bold text-sm transition shadow-sm">
+            Shop Laser Products ↑
+          </button>
+          <button onclick="openQuoteModal('Laser Engraved Goods')" class="px-5 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-gray-950 font-bold text-sm transition">
+            Request Batch Engraving Quote
+          </button>
+        </div>
+      </div>
+
+      <!-- 4 Key Technical Capability Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="p-5 rounded-2xl bg-[#FAFAFA] border border-gray-200/80 space-y-1.5">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-amber-600">Stock 55W CO2 Power</span>
+          <h3 class="font-display font-bold text-base text-gray-900">Clear Acrylic & Deep Wood</h3>
+          <p class="text-xs text-gray-600 leading-relaxed">Cuts up to 18mm hardwoods and crystal-clear cast acrylic cleanly with smooth edges—no opaque beam pass-through.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-[#FAFAFA] border border-gray-200/80 space-y-1.5">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-blue-700">6,000 mm/s Hybrid Motion</span>
+          <h3 class="font-display font-bold text-base text-gray-900">High-Throughput Batch Runs</h3>
+          <p class="text-xs text-gray-600 leading-relaxed">Ultra-fast galvanometer + gantry kinematics finish corporate tumbler orders, event coasters, and wedding favors in record time.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-[#FAFAFA] border border-gray-200/80 space-y-1.5">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-700">Triple-Camera ACS Vision</span>
+          <h3 class="font-display font-bold text-base text-gray-900">Pinpoint Multi-Item Alignment</h3>
+          <p class="text-xs text-gray-600 leading-relaxed">Auto-detects irregular shapes, curved mugs, and batch trays to align logos with sub-millimeter precision.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-[#FAFAFA] border border-gray-200/80 space-y-1.5">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-gray-700">Stock Laser Material Honesty</span>
+          <h3 class="font-display font-bold text-base text-gray-900">Coated Metals & Permanent Etch</h3>
+          <p class="text-xs text-gray-600 leading-relaxed">Strips powder-coated & anodized metals down to bright steel, and permanently frosts glass & slate. <em>(Uncoated bare metals require ceramic marking spray or fiber/IR module.)</em></p>
+        </div>
+      </div>
+
+      <!-- Interactive Material & Finish Explorer -->
+      <div class="bg-[#FAFAFA] rounded-3xl p-5 sm:p-8 border border-gray-200/90 shadow-xs space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-gray-200 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Interactive Spec Guide</span>
+            <h3 class="font-display font-extrabold text-xl text-gray-900">xTool X1 Stock Laser Material & Finish Explorer</h3>
+          </div>
+          <span class="text-xs font-semibold text-gray-500">Tap a material below to inspect engraving finish & sample pricing</span>
+        </div>
+
+        <!-- Material Selector Pills -->
+        <div class="flex flex-wrap gap-2" id="laser-material-tabs">
+          <button onclick="selectLaserMaterial('wood')" data-mat="wood" class="laser-mat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-[#111827] text-white transition">
+            🪵 Wood & Bamboo
+          </button>
+          <button onclick="selectLaserMaterial('acrylic')" data-mat="acrylic" class="laser-mat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white border border-gray-200 text-gray-700 hover:border-amber-400 transition">
+            💎 Clear & Colored Acrylic
+          </button>
+          <button onclick="selectLaserMaterial('drinkware')" data-mat="drinkware" class="laser-mat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white border border-gray-200 text-gray-700 hover:border-amber-400 transition">
+            🥤 Powder-Coated Drinkware
+          </button>
+          <button onclick="selectLaserMaterial('leather')" data-mat="leather" class="laser-mat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white border border-gray-200 text-gray-700 hover:border-amber-400 transition">
+            🧢 Leather & Hat Patches
+          </button>
+          <button onclick="selectLaserMaterial('stoneglass')" data-mat="stoneglass" class="laser-mat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white border border-gray-200 text-gray-700 hover:border-amber-400 transition">
+            🥂 Slate Stone & Glassware
+          </button>
+        </div>
+
+        <!-- Dynamic Material Details Panel -->
+        <div id="laser-material-panel" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center bg-white p-5 sm:p-6 rounded-2xl border border-gray-200/80">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
   <!-- ==================== INTERACTIVE 60-SECOND BULK QUOTE CALCULATOR SECTION ==================== -->
   <section id="bulk-quote-section" class="bg-[#111827] text-white py-14 sm:py-20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -451,9 +556,10 @@
             <div>
               <label class="block text-xs font-bold uppercase tracking-wider text-gray-500 mb-1.5">1. Service Category</label>
               <select id="inline-quote-service" onchange="updateInlineQuote()" class="w-full p-3 rounded-xl bg-gray-100 border border-gray-200 font-semibold text-sm focus:border-amber-500 outline-none">
+                <option value="laser_goods" data-base="28">Laser Engraved Goods (Boards, Acrylic, Slate)</option>
                 <option value="apparel" data-base="22">Branded Apparel (Tees, Polos, Hoodies)</option>
-                <option value="drinkware" data-base="18">Engraved Tumblers & Drinkware</option>
-                <option value="giveaways" data-base="12">Trade Show Giveaways & Totes</option>
+                <option value="drinkware" data-base="18">Rotary Laser Engraved Tumblers & Drinkware</option>
+                <option value="giveaways" data-base="12">Trade Show Giveaways & Leather Patch Hats</option>
                 <option value="decor" data-base="26">Custom Towels & Home Decor</option>
                 <option value="cakes" data-base="65">Custom Event Cakes & 3D Gelatin</option>
               </select>
@@ -462,9 +568,9 @@
             <div>
               <label class="block text-xs font-bold uppercase tracking-wider text-gray-500 mb-1.5">2. Decoration Method</label>
               <select id="inline-quote-method" onchange="updateInlineQuote()" class="w-full p-3 rounded-xl bg-gray-100 border border-gray-200 font-semibold text-sm focus:border-amber-500 outline-none">
+                <option value="laser" data-mult="1.08">xTool X1 Precision Laser / Rotary Etch</option>
                 <option value="dtf" data-mult="1.0">Full-Color DTF / Screen Print</option>
                 <option value="embroidery" data-mult="1.18">3D Puff / Classic Embroidery (+18%)</option>
-                <option value="laser" data-mult="1.12">Precision Laser Engraving (+12%)</option>
                 <option value="artisan" data-mult="1.05">Handcrafted Culinary / Sublimation</option>
               </select>
             </div>
@@ -614,6 +720,7 @@
         <div>
           <h4 class="font-display font-bold text-sm uppercase tracking-wider text-gray-900 mb-3">Shop Categories</h4>
           <ul class="space-y-2 text-sm text-gray-600">
+            <li><button onclick="selectCategory('Laser Engraving'); scrollToShop();" class="hover:text-amber-600 font-semibold text-amber-800">⚡ xTool X1 Laser Engraving</button></li>
             <li><button onclick="selectCategory('Branded Apparel'); scrollToShop();" class="hover:text-amber-600">Branded Apparel & Hoodies</button></li>
             <li><button onclick="selectCategory('Latin America Heritage'); scrollToShop();" class="hover:text-amber-600">Latin America Heritage Gear</button></li>
             <li><button onclick="selectCategory('Home Decor'); scrollToShop();" class="hover:text-amber-600">Artisan Towels & Pillows</button></li>
@@ -834,9 +941,44 @@
           <input
             type="text"
             id="modal-custom-note"
+            oninput="updateLiveEngravingPreview()"
             placeholder="e.g., Add 'Familia Gómez 2026', chest logo, or cake inscription..."
             class="w-full px-3.5 py-2.5 rounded-xl bg-gray-100 text-sm border border-transparent focus:bg-white focus:border-amber-500 outline-none"
           />
+        </div>
+
+        <!-- Live xTool X1 Engraving Simulator (Shown automatically for Laser Engraving products) -->
+        <div id="modal-laser-preview-box" class="hidden space-y-3 p-4 rounded-2xl bg-gray-50 border border-amber-300/80">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-amber-800">⚡ Live xTool X1 Engraving Preview</span>
+            <span class="text-[11px] font-semibold text-gray-500" id="laser-preview-finish-label">Charred Wood Etch</span>
+          </div>
+
+          <!-- Simulated Engraved Plate -->
+          <div id="laser-preview-plate" class="w-full py-6 px-4 rounded-xl flex flex-col items-center justify-center text-center shadow-inner transition-all duration-200 border">
+            <span id="laser-preview-text" class="text-lg sm:text-xl font-bold tracking-wide break-words max-w-full">
+              YOUR CUSTOM ENGRAVING
+            </span>
+            <span id="laser-preview-sub" class="text-[11px] mt-1 opacity-80">
+              Precision xTool X1 55W CO2 Etch
+            </span>
+          </div>
+
+          <!-- Font Style Selector -->
+          <div>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-gray-500 mb-1.5">Engraving Font Style</label>
+            <div class="grid grid-cols-3 gap-2" id="laser-font-pills">
+              <button type="button" onclick="selectLaserFont('serif')" data-font="serif" class="laser-font-btn py-1.5 px-2 rounded-lg text-xs font-serif font-bold bg-gray-900 text-white border border-gray-900">
+                Heritage Serif
+              </button>
+              <button type="button" onclick="selectLaserFont('sans')" data-font="sans" class="laser-font-btn py-1.5 px-2 rounded-lg text-xs font-sans font-bold bg-white text-gray-700 border border-gray-200">
+                Modern Sans
+              </button>
+              <button type="button" onclick="selectLaserFont('italic')" data-font="italic" class="laser-font-btn py-1.5 px-2 rounded-lg text-xs font-serif italic font-bold bg-white text-gray-700 border border-gray-200">
+                Script Monogram
+              </button>
+            </div>
+          </div>
         </div>
 
         <!-- Quantity Selector -->
@@ -877,6 +1019,7 @@
           <div>
             <label class="block text-xs font-bold text-gray-600 mb-1">Project Type</label>
             <select id="modal-quote-service" onchange="recalcModalQuote()" class="w-full p-2.5 rounded-xl bg-gray-100 text-sm font-semibold outline-none">
+              <option value="Laser Engraved Goods" data-base="28">Laser Engraved Goods</option>
               <option value="Branded Apparel" data-base="22">Branded Apparel</option>
               <option value="Engraved Drinkware" data-base="18">Engraved Drinkware</option>
               <option value="Event Giveaways" data-base="12">Event Giveaways</option>
@@ -990,6 +1133,90 @@
      * Promotional & Events, and Custom Cakes & 3D Gelatin Art.
      */
     const PRODUCTS = [
+      {
+        id: 'cr-laser-board-01',
+        title: 'Custom Laser-Engraved Acacia Wood Cutting Board',
+        category: 'Laser Engraving',
+        country: 'All',
+        price: 44.00,
+        badge: '⚡ xTool X1 Deep CO2 Wood Etch',
+        desc: 'Solid sustainably harvested acacia hardwood cutting & charcuterie board deeply engraved via our stock 55W CO2 laser and conditioned with food-safe mineral oil & beeswax.',
+        sizes: ['Medium (12" x 8")', 'Large Serving Board (16" x 11")', 'Paddle Charcuterie Board (18" x 9")'],
+        colors: ['Natural Acacia (Deep Char)', 'Warm Walnut Finish', 'Bamboo Board'],
+        svgType: 'laser-board',
+        laserFinish: 'wood',
+        accent: '#92400E'
+      },
+      {
+        id: 'cr-laser-tumbler-02',
+        title: '20oz Powder-Coated Tumbler — Rotary Laser Etched',
+        category: 'Laser Engraving',
+        country: 'All',
+        price: 26.00,
+        badge: '⚡ 360° Rotary Stainless Reveal',
+        desc: 'Double-wall vacuum insulated stainless tumbler. Our xTool X1 strips the powder coating cleanly to reveal permanent, dishwasher-safe bright brushed steel.',
+        sizes: ['20 oz Travel Tumbler', '30 oz XL Tumbler'],
+        colors: ['Matte Black', 'Midnight Navy', 'Terracotta Clay', 'Desert Sand'],
+        svgType: 'tumbler',
+        laserFinish: 'steel',
+        accent: '#111827'
+      },
+      {
+        id: 'cr-laser-acrylic-03',
+        title: '3D Illuminated Cast Acrylic LED Business & QR Sign',
+        category: 'Laser Engraving',
+        country: 'All',
+        price: 52.00,
+        badge: '⚡ Flame-Polished CO2 Acrylic Cut',
+        desc: 'Precision-cut and frosted cast acrylic tabletop plaque with warm walnut or black LED base. Ideal for storefront counters, Instagram/Wi-Fi QR codes, and reception desks.',
+        sizes: ['8" x 10" Countertop Plaque', '10" x 14" Statement Sign'],
+        colors: ['Crystal Clear Acrylic', 'Black & Gold Two-Tone', 'Frosted White & Amber'],
+        svgType: 'laser-acrylic',
+        laserFinish: 'acrylic',
+        accent: '#0284C7'
+      },
+      {
+        id: 'cr-laser-leather-04',
+        title: 'Full-Grain Leather Patch Trucker Hat',
+        category: 'Laser Engraving',
+        country: 'All',
+        price: 28.00,
+        badge: '⚡ Top-Grain Cowhide Emboss',
+        desc: 'Genuine vegetable-tanned full-grain leather patch laser-engraved with rich dark-char detail and permanently heat-bonded onto a structured breathable mesh trucker cap.',
+        sizes: ['One Size (Snapback)', 'Bulk 12-Pack Team Bundle'],
+        colors: ['Black / Saddle Tan Patch', 'Charcoal / Russet Patch', 'Heather Gray / Dark Brown'],
+        svgType: 'laser-hat',
+        laserFinish: 'leather',
+        accent: '#78350F'
+      },
+      {
+        id: 'cr-laser-slate-05',
+        title: 'Natural Black Slate Coaster Set (4-Pack)',
+        category: 'Laser Engraving',
+        country: 'All',
+        price: 32.00,
+        badge: '⚡ High-Contrast Frosted Stone',
+        desc: 'Hand-chiseled natural black slate coasters with felt backing. High-speed CO2 laser vitrification produces a crisp, permanent white-silver stone mark.',
+        sizes: ['Set of 4 Round (4")', 'Set of 4 Square (4" x 4")'],
+        colors: ['Natural Black Slate'],
+        svgType: 'laser-slate',
+        laserFinish: 'slate',
+        accent: '#374151'
+      },
+      {
+        id: 'cr-laser-glass-06',
+        title: 'Frosted Custom Champagne Flutes / Pilsner Set (Pair)',
+        category: 'Laser Engraving',
+        country: 'All',
+        price: 36.00,
+        badge: '⚡ Micro-Frosted CO2 Glass Etch',
+        desc: 'Set of 2 crystal-clear glasses permanently micro-frosted via rotary CO2 laser. Dishwasher-safe custom names, wedding dates, or corporate crests.',
+        sizes: ['2x Champagne Flutes (8 oz)', '2x Stemless Wine Glasses (15 oz)', '2x Tall Pilsner Glasses (16 oz)'],
+        colors: ['Clear Micro-Frosted Glass'],
+        svgType: 'laser-glass',
+        laserFinish: 'glass',
+        accent: '#0EA5E9'
+      },
       {
         id: 'cr-hoodie-01',
         title: 'Heavyweight Custom Hoodie',
@@ -1280,6 +1507,106 @@
     let modalSelectedSize = '';
     let modalSelectedColor = '';
     let modalQty = 1;
+    let modalLaserFont = 'serif';
+
+    /**
+     * xTool X1 Material & Finish Explorer Data
+     */
+    const LASER_MATERIALS = {
+      wood: {
+        title: 'Hardwoods, Bamboo & Birch Plywood',
+        specs: 'Stock 55W CO2 Laser • Cuts up to 18mm & Deep Relief Engraving',
+        description: 'Produces a rich, caramelized dark-brown contrast with crisp 3D depth. Ideal for acacia cutting boards, custom restaurant menus, keychains, and layered architectural wall art.',
+        applications: ['Acacia & Walnut Cutting Boards', 'Layered 3D Map & Logo Signs', 'Custom Wood Ornaments & Coasters'],
+        turnaround: '2–3 Business Days',
+        samplePrice: 'From $18.00 / pc',
+        previewBg: 'bg-amber-900 text-amber-200 border-amber-700',
+        previewLabel: 'DEEP CHARRED ACACIA WOOD'
+      },
+      acrylic: {
+        title: 'Clear & Colored Cast Acrylic (PMMA)',
+        specs: 'Stock 55W CO2 Laser • Flame-Polished Edges & Frosted White Etch',
+        description: 'Unlike diode lasers that pass straight through transparent plastics, our stock 55W CO2 laser cuts clear, frosted, mirrored, and colored cast acrylic cleanly with glassy edges.',
+        applications: ['LED Illuminated Countertop QR Signs', '3D Raised Lobby & Salon Logos', 'Acrylic Wedding Table Numbers & Cake Toppers'],
+        turnaround: '2–4 Business Days',
+        samplePrice: 'From $24.00 / pc',
+        previewBg: 'bg-sky-950 text-sky-200 border-sky-500',
+        previewLabel: 'FROSTED EDGE-LIT ACRYLIC'
+      },
+      drinkware: {
+        title: 'Powder-Coated & Anodized Drinkware',
+        specs: '6,000 mm/s Hybrid Rotary • Strips Coating to Bare Stainless Steel',
+        description: 'Our rotary attachment wraps artwork 360° around tumblers, flasks, and mugs, cleanly vaporizing the outer powder coat to reveal gleaming, permanent stainless steel underneath.',
+        applications: ['20oz & 30oz Insulated Tumblers', 'Corporate Employee Welcome Flasks', 'Anodized Aluminum Bottle Openers & Tags'],
+        turnaround: '1–3 Business Days',
+        samplePrice: 'From $22.00 / pc',
+        previewBg: 'bg-gray-900 text-gray-200 border-gray-600',
+        previewLabel: 'BRIGHT STAINLESS STEEL REVEAL'
+      },
+      leather: {
+        title: 'Full-Grain Vegetable-Tanned & PU Leather',
+        specs: 'Triple-Camera ACS Alignment • Crisp Dark-Char Debossed Look',
+        description: 'Delivers a classic stamped-leather appearance with zero brass die fees—making single custom hat patches, wallets, and journal covers fast and affordable.',
+        applications: ['Custom Leather Patch Trucker Hats', 'Engraved Leatherette Portfolios & Journals', 'Keychains, Luggage Tags & Apron Patches'],
+        turnaround: '1–2 Business Days',
+        samplePrice: 'From $16.00 / pc',
+        previewBg: 'bg-amber-800 text-amber-950 border-amber-950',
+        previewLabel: 'DARK-BURNED TOP-GRAIN LEATHER'
+      },
+      stoneglass: {
+        title: 'Natural Slate Stone, Marble, Ceramic & Glass',
+        specs: 'Micro-Vitrification CO2 Etch • Permanent Dishwasher-Safe Frost',
+        description: 'Creates a refined white-silver frosted mark on dark slate coasters and smooth satin etching on champagne flutes, beer mugs, and glazed ceramic tiles.',
+        applications: ['Natural Black Slate Coaster Sets', 'Frosted Wedding Champagne Flutes & Pilsners', 'Engraved Marble Cheese Boards & Memorial Plaques'],
+        turnaround: '2–3 Business Days',
+        samplePrice: 'From $26.00 / set',
+        previewBg: 'bg-slate-800 text-slate-100 border-slate-500',
+        previewLabel: 'FROSTED STONE & GLASS ETCH'
+      }
+    };
+
+    function selectLaserMaterial(matKey) {
+      const data = LASER_MATERIALS[matKey];
+      if (!data) return;
+
+      document.querySelectorAll('.laser-mat-tab').forEach(btn => {
+        if (btn.dataset.mat === matKey) {
+          btn.className = 'laser-mat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-[#111827] text-white transition';
+        } else {
+          btn.className = 'laser-mat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white border border-gray-200 text-gray-700 hover:border-amber-400 transition';
+        }
+      });
+
+      const panel = document.getElementById('laser-material-panel');
+      if (!panel) return;
+      panel.innerHTML = `
+        <div class="lg:col-span-7 space-y-3">
+          <span class="inline-block px-2.5 py-1 rounded-lg bg-amber-50 text-amber-900 text-xs font-bold">${data.specs}</span>
+          <h4 class="font-display font-extrabold text-xl text-gray-900">${data.title}</h4>
+          <p class="text-sm text-gray-600 leading-relaxed">${data.description}</p>
+          <div class="pt-1">
+            <p class="text-xs font-bold uppercase tracking-wider text-gray-400 mb-1.5">Popular Studio Applications:</p>
+            <div class="flex flex-wrap gap-2">
+              ${data.applications.map(app => `<span class="px-2.5 py-1 rounded-lg bg-gray-100 text-gray-800 text-xs font-semibold">✓ ${app}</span>`).join('')}
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-5 space-y-3">
+          <div class="p-6 rounded-2xl border-2 ${data.previewBg} text-center shadow-inner">
+            <p class="text-[10px] uppercase tracking-widest opacity-75">xTool X1 Finish Sample</p>
+            <p class="font-display font-extrabold text-lg tracking-wide mt-1">${data.previewLabel}</p>
+            <p class="text-xs opacity-80 mt-1">COLOMBIA REPUBLIC STUDIO</p>
+          </div>
+          <div class="flex items-center justify-between px-2 text-xs text-gray-600">
+            <span>Turnaround: <strong class="text-gray-900">${data.turnaround}</strong></span>
+            <span>Pricing: <strong class="text-emerald-700">${data.samplePrice}</strong></span>
+          </div>
+          <button onclick="selectCategory('Laser Engraving'); scrollToShop();" class="w-full py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-gray-950 font-bold text-xs transition">
+            Customize ${data.title.split(' ')[0]} Items in Shop →
+          </button>
+        </div>
+      `;
+    }
 
     /**
      * Generates crisp inline studio SVG artwork for every product card & modal
@@ -1287,6 +1614,44 @@
     function getProductSVG(product) {
       const c = product.accent || '#111827';
       switch (product.svgType) {
+        case 'laser-board':
+          return `<svg viewBox="0 0 120 120" class="w-28 h-28 drop-shadow-sm">
+            <rect x="28" y="26" width="64" height="74" rx="10" fill="#B45309" stroke="#78350F" stroke-width="2.5"/>
+            <rect x="52" y="14" width="16" height="14" rx="4" fill="#92400E"/>
+            <circle cx="60" cy="20" r="2.5" fill="#FAFAFA"/>
+            <rect x="36" y="42" width="48" height="44" rx="6" fill="none" stroke="#FDE68A" stroke-width="1.2" stroke-dasharray="3 2"/>
+            <text x="60" y="61" text-anchor="middle" fill="#FEF3C7" font-size="7.5" font-weight="bold" font-family="serif">LA FAMILIA</text>
+            <text x="60" y="72" text-anchor="middle" fill="#FDE68A" font-size="5.8" font-family="sans-serif">xTool X1 ETCH</text>
+          </svg>`;
+        case 'laser-acrylic':
+          return `<svg viewBox="0 0 120 120" class="w-28 h-28 drop-shadow-sm">
+            <rect x="30" y="20" width="60" height="66" rx="8" fill="#E0F2FE" stroke="#0284C7" stroke-width="2.5"/>
+            <rect x="24" y="86" width="72" height="14" rx="4" fill="#1F2937"/>
+            <rect x="30" y="84" width="60" height="3" fill="#38BDF8"/>
+            <text x="60" y="49" text-anchor="middle" fill="#0369A1" font-size="7.5" font-weight="bold" font-family="sans-serif">SCAN & FOLLOW</text>
+            <rect x="50" y="55" width="20" height="20" rx="2" fill="none" stroke="#0284C7" stroke-width="1.8"/>
+          </svg>`;
+        case 'laser-hat':
+          return `<svg viewBox="0 0 120 120" class="w-28 h-28 drop-shadow-sm">
+            <path d="M28 68 C28 38, 92 38, 92 68 Z" fill="#1F2937"/>
+            <path d="M24 68 Q60 76 102 68 L96 76 Q60 84 24 74 Z" fill="#111827"/>
+            <rect x="44" y="48" width="32" height="15" rx="3" fill="#D97706" stroke="#78350F" stroke-width="1.5"/>
+            <text x="60" y="58" text-anchor="middle" fill="#451A03" font-size="6.2" font-weight="bold" font-family="serif">LEATHER</text>
+          </svg>`;
+        case 'laser-slate':
+          return `<svg viewBox="0 0 120 120" class="w-28 h-28 drop-shadow-sm">
+            <circle cx="64" cy="62" r="34" fill="#1F2937" stroke="#4B5563" stroke-width="2"/>
+            <circle cx="56" cy="56" r="34" fill="#111827" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="4 2"/>
+            <text x="56" y="54" text-anchor="middle" fill="#F9FAFB" font-size="7.5" font-weight="bold" font-family="serif">EST. 2026</text>
+            <text x="56" y="65" text-anchor="middle" fill="#D1D5DB" font-size="5.8" font-family="sans-serif">SLATE ETCH</text>
+          </svg>`;
+        case 'laser-glass':
+          return `<svg viewBox="0 0 120 120" class="w-28 h-28 drop-shadow-sm">
+            <path d="M44 22 L76 22 L72 62 C70 72, 50 72, 48 62 Z" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="2"/>
+            <line x1="60" y1="70" x2="60" y2="94" stroke="#0EA5E9" stroke-width="3"/>
+            <ellipse cx="60" cy="95" rx="16" ry="4" fill="#BAE6FD" stroke="#0EA5E9" stroke-width="1.5"/>
+            <text x="60" y="46" text-anchor="middle" fill="#0369A1" font-size="6.5" font-weight="bold" font-family="serif">FROSTED</text>
+          </svg>`;
         case 'hoodie':
           return `<svg viewBox="0 0 120 120" class="w-28 h-28 drop-shadow-sm">
             <path d="M35 28 C35 16, 85 16, 85 28 L104 46 L94 60 L84 50 L84 98 L36 98 L36 50 L26 60 L16 46 Z" fill="${c}" rx="6"/>
@@ -1513,6 +1878,7 @@
       modalSelectedSize = prod.sizes[0];
       modalSelectedColor = prod.colors[0];
       modalQty = 1;
+      modalLaserFont = 'serif';
 
       document.getElementById('modal-prod-category').textContent = prod.category;
       document.getElementById('modal-prod-title').textContent = prod.title;
@@ -1522,8 +1888,60 @@
       document.getElementById('modal-custom-note').value = '';
       document.getElementById('modal-qty-val').textContent = '1';
 
+      // Toggle live laser engraving simulator if product is in Laser Engraving category
+      const laserBox = document.getElementById('modal-laser-preview-box');
+      if (prod.category === 'Laser Engraving') {
+        laserBox.classList.remove('hidden');
+        updateLiveEngravingPreview();
+      } else {
+        laserBox.classList.add('hidden');
+      }
+
       renderModalPills();
       document.getElementById('customize-modal').classList.remove('hidden');
+    }
+
+    function selectLaserFont(fontKey) {
+      modalLaserFont = fontKey;
+      document.querySelectorAll('.laser-font-btn').forEach(btn => {
+        if (btn.dataset.font === fontKey) {
+          btn.classList.add('bg-gray-900', 'text-white', 'border-gray-900');
+          btn.classList.remove('bg-white', 'text-gray-700', 'border-gray-200');
+        } else {
+          btn.classList.remove('bg-gray-900', 'text-white', 'border-gray-900');
+          btn.classList.add('bg-white', 'text-gray-700', 'border-gray-200');
+        }
+      });
+      updateLiveEngravingPreview();
+    }
+
+    function updateLiveEngravingPreview() {
+      if (!activeModalProduct || activeModalProduct.category !== 'Laser Engraving') return;
+      const plate = document.getElementById('laser-preview-plate');
+      const textEl = document.getElementById('laser-preview-text');
+      const finishLabel = document.getElementById('laser-preview-finish-label');
+      const rawNote = document.getElementById('modal-custom-note').value.trim();
+
+      textEl.textContent = rawNote || 'YOUR CUSTOM ENGRAVING';
+
+      // Apply font style
+      textEl.classList.remove('font-serif', 'font-sans', 'italic');
+      if (modalLaserFont === 'serif') textEl.classList.add('font-serif');
+      else if (modalLaserFont === 'italic') textEl.classList.add('font-serif', 'italic');
+      else textEl.classList.add('font-sans');
+
+      // Apply material finish styling
+      const finishStyles = {
+        wood: { cls: 'bg-amber-900 text-amber-200 border-amber-700', label: 'Deep Charred Acacia Wood' },
+        steel: { cls: 'bg-gray-900 text-gray-200 border-gray-600', label: 'Stainless Steel Powder-Coat Reveal' },
+        acrylic: { cls: 'bg-sky-950 text-sky-200 border-sky-500', label: 'Frosted Edge-Lit Acrylic' },
+        leather: { cls: 'bg-amber-700 text-amber-950 border-amber-950', label: 'Dark-Burned Full-Grain Leather' },
+        slate: { cls: 'bg-slate-800 text-slate-100 border-slate-500', label: 'High-Contrast Frosted Slate' },
+        glass: { cls: 'bg-cyan-950 text-cyan-100 border-cyan-500', label: 'Micro-Frosted CO2 Glass Etch' }
+      };
+      const styleObj = finishStyles[activeModalProduct.laserFinish] || finishStyles.wood;
+      plate.className = `w-full py-6 px-4 rounded-xl flex flex-col items-center justify-center text-center shadow-inner transition-all duration-200 border ${styleObj.cls}`;
+      finishLabel.textContent = `${styleObj.label} (${modalSelectedColor})`;
     }
 
     function renderModalPills() {
@@ -1550,6 +1968,7 @@
     function selectModalColor(c) {
       modalSelectedColor = c;
       renderModalPills();
+      updateLiveEngravingPreview();
     }
 
     function adjustModalQty(delta) {
@@ -1563,7 +1982,10 @@
 
     function confirmModalAddToCart() {
       if (!activeModalProduct) return;
-      const note = document.getElementById('modal-custom-note').value.trim();
+      const rawNote = document.getElementById('modal-custom-note').value.trim();
+      const note = activeModalProduct.category === 'Laser Engraving'
+        ? `${rawNote ? rawNote + ' ' : ''}[Font: ${modalLaserFont.toUpperCase()}]`
+        : rawNote;
       addItemToCart(activeModalProduct, modalSelectedSize, modalSelectedColor, note, modalQty);
       closeCustomizeModal();
     }
@@ -1859,6 +2281,15 @@ TOTAL CHARGED:  $${totals.total.toFixed(2)}`;
     function openQuoteModal(defaultService = 'Branded Apparel', defaultQty = 30) {
       document.getElementById('quote-modal-form').classList.remove('hidden');
       document.getElementById('quote-modal-success').classList.add('hidden');
+      const sel = document.getElementById('modal-quote-service');
+      if (sel) {
+        for (let i = 0; i < sel.options.length; i++) {
+          if (sel.options[i].value.toLowerCase().includes(defaultService.toLowerCase())) {
+            sel.selectedIndex = i;
+            break;
+          }
+        }
+      }
       document.getElementById('modal-quote-qty').value = defaultQty;
       recalcModalQuote();
       document.getElementById('quote-modal').classList.remove('hidden');
@@ -1935,6 +2366,7 @@ TOTAL CHARGED:  $${totals.total.toFixed(2)}`;
     // Initialize Storefront on Load
     window.addEventListener('DOMContentLoaded', () => {
       renderProducts();
+      selectLaserMaterial('wood');
       updateInlineQuote();
       updateCartUI();
     });
